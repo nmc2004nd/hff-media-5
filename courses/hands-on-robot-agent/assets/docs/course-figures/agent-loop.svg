@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="296" viewBox="0 0 640 296">
+<title>Vòng phản hồi tác vụ của robot agent</title>
+<defs>
+<marker id="ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 8 5 L 0 9 z" fill="#4c5f79"/></marker>
+<marker id="accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 8 5 L 0 9 z" fill="#164bc4"/></marker>
+<marker id="red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 8 5 L 0 9 z" fill="#a3362e"/></marker>
+<marker id="blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 8 5 L 0 9 z" fill="#385984"/></marker>
+</defs>
+<g font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+<rect x="1" y="1" width="638" height="294" rx="18" fill="#f5f8fe" stroke="#dbe4ef"/>
+<rect x="24" y="23" width="142" height="58" rx="12" fill="#faf0d9" stroke="#d4b776"/>
+<text x="95.0" y="60.0" text-anchor="middle" font-size="23" font-weight="680" fill="#77520c">Mục tiêu</text>
+<polyline points="173,52 212,52" fill="none" stroke="#4c5f79" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ink)"/>
+<rect x="220" y="23" width="172" height="58" rx="12" fill="#eef2f8" stroke="#b3c4db"/>
+<text x="306.0" y="60.0" text-anchor="middle" font-size="23" font-weight="680" fill="#385984">Quan sát</text>
+<polyline points="400,52 434,52" fill="none" stroke="#4c5f79" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ink)"/>
+<rect x="442" y="23" width="174" height="58" rx="12" fill="#eaf2ff" stroke="#a9c4f6"/>
+<text x="529.0" y="60.0" text-anchor="middle" font-size="23" font-weight="680" fill="#164bc4">Chọn skill</text>
+<polyline points="529,89 529,134" fill="none" stroke="#4c5f79" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ink)"/>
+<rect x="442" y="142" width="174" height="58" rx="12" fill="#ffffff" stroke="#dbe4ef"/>
+<text x="529.0" y="179.0" text-anchor="middle" font-size="23" font-weight="680" fill="#14243b">Thực thi</text>
+<polyline points="434,171 400,171" fill="none" stroke="#4c5f79" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ink)"/>
+<rect x="220" y="142" width="172" height="58" rx="12" fill="#eaf2ff" stroke="#a9c4f6"/>
+<text x="306.0" y="179.0" text-anchor="middle" font-size="23" font-weight="680" fill="#164bc4">Kiểm tra</text>
+<polyline points="211,171 174,171" fill="none" stroke="#164bc4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#accent)"/>
+<rect x="24" y="142" width="142" height="58" rx="12" fill="#eaf2ff" stroke="#a9c4f6"/>
+<text x="95.0" y="179.0" text-anchor="middle" font-size="23" font-weight="680" fill="#164bc4" style="font-size: 19.75px;">Đạt, kết thúc</text>
+<polyline points="305,207 305,232 194,232 194,109 305,109 305,90" fill="none" stroke="#385984" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue)"/>
+<text x="320" y="270" text-anchor="middle" font-size="22" font-weight="650" fill="#385984">Chưa đạt: đọc trạng thái mới, chọn lại hành động</text>
+</g></svg>

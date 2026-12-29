@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="930" viewBox="0 0 1500 930" role="img" aria-labelledby="title desc">
+<title id="title">Hình 12-6 | Động tác xong rồi còn phải xem vật có thật sự đúng chỗ không</title><desc id="desc">Đọc theo mũi tên: động tác xong → quan sát kiểm chứng → mới vào giai đoạn kế; kiểm tra then chốt nào hỏng cũng dừng tác vụ.</desc>
+<rect width="1500" height="930" fill="#F5F8FC"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#69788A"/></marker><marker id="green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#17816E"/></marker><marker id="blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2463B5"/></marker></defs>
+<text x="45" y="58" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="700" fill="#18334B" text-anchor="start">Hình 12-6 | Động tác xong rồi còn phải xem vật có thật sự đúng chỗ không</text>
+<text x="45" y="100" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#69788A" text-anchor="start">Đọc theo mũi tên: động tác xong → quan sát kiểm chứng → mới vào giai đoạn kế; kiểm tra then chốt nào hỏng cũng dừng tác vụ.</text>
+<rect x="45" y="155" width="425" height="165" rx="15" fill="white" stroke="#2463B5" stroke-width="2"/>
+<text x="65" y="192" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#2463B5" text-anchor="start">① Tiếp cận, khép, nâng</text>
+<text x="65" y="228" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Tới tiền gắp → đi thẳng tới gần → khép</text>
+<text x="65" y="259" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">TCP nâng cao 0.12 m</text>
+<text x="65" y="290" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Phản hồi khép chỉ cho biết gripper bị cản</text>
+<rect x="535" y="155" width="425" height="165" rx="15" fill="white" stroke="#17816E" stroke-width="2"/>
+<text x="555" y="192" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#17816E" text-anchor="start">② Xem táo có lên theo tay không</text>
+<text x="555" y="228" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Tâm thị giác cao hơn mặt bàn 0.10 m</text>
+<text x="555" y="259" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Ít nhất 5 mẫu hợp lệ, duy trì khoảng 1 s</text>
+<text x="555" y="290" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start" style="font-size: 18.48px;"><tspan x="555" dy="0.00em" style="font-size: 18.48px;">Dấu thời gian mới, TCP cùng</tspan><tspan x="555" dy="1.0em" style="font-size: 18.48px;">frame để tránh nhận nhầm</tspan></text>
+<rect x="1025" y="155" width="425" height="165" rx="15" fill="white" stroke="#2463B5" stroke-width="2"/>
+<text x="1045" y="192" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#2463B5" text-anchor="start">③ Thu tay, cầm vật vận chuyển</text>
+<text x="1045" y="228" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Kiểm chứng đạt mới cầm vật về home</text>
+<text x="1045" y="259" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start" style="font-size: 20.12px;">Trong NAV giữ kẹp, giám sát độ mở gripper</text>
+<text x="1045" y="290" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start" style="font-size: 19.11px;">Dừng ở bàn xa, dừng tinh, kiểm lại rồi về ARM</text>
+<path d="M470 235 H533" fill="none" stroke="#69788A" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M960 235 H1023" fill="none" stroke="#69788A" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M1238 320 V408" fill="none" stroke="#69788A" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1025" y="410" width="425" height="165" rx="15" fill="white" stroke="#2463B5" stroke-width="2"/>
+<text x="1045" y="447" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#2463B5" text-anchor="start">④ Đặt xuống, mở, rút lên</text>
+<text x="1045" y="483" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Tới trên ô → hạ → nhả tường minh</text>
+<text x="1045" y="514" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Bỏ khối va chạm vật cầm, tay rút lên</text>
+<text x="1045" y="545" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Chừa chỗ cho camera nhìn tấm nhận</text>
+<rect x="535" y="410" width="425" height="165" rx="15" fill="white" stroke="#17816E" stroke-width="2"/>
+<text x="555" y="447" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#17816E" text-anchor="start">⑤ Xem vật có nằm yên trên tấm</text>
+<text x="555" y="483" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Gần ô chỉ định, trên mặt tấm</text>
+<text x="555" y="514" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start" style="font-size: 15.83px;">Ổn định liên tục khoảng 1.5 s; không dùng lại frame cũ</text>
+<text x="555" y="545" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start" style="font-size: 18.48px;"><tspan x="555" dy="0.00em" style="font-size: 18.48px;">Cửa sổ trực tuyến khá rộng,</tspan><tspan x="555" dy="1.0em" style="font-size: 18.48px;">không thay nghiệm thu vật lý</tspan></text>
+<rect x="45" y="410" width="425" height="165" rx="15" fill="white" stroke="#BC641D" stroke-width="2"/>
+<text x="65" y="447" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#BC641D" text-anchor="start">⑥ Quả kế, hoặc kết thúc</text>
+<text x="65" y="483" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">A kiểm chứng đặt đạt: nhận thức lại B</text>
+<text x="65" y="514" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Loại tấm nhận; B vào ô 1</text>
+<text x="65" y="545" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">B kiểm chứng đạt: home → IDLE → DONE</text>
+<path d="M1025 490 H962" fill="none" stroke="#69788A" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M535 490 H472" fill="none" stroke="#69788A" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="45" y="635" width="1410" height="145" rx="15" fill="#FFF5E7" stroke="#D7AA70" stroke-width="2"/>
+<text x="70" y="674" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#BC641D" text-anchor="start">Nhánh riêng của kiểm chứng đặt: khi YOLO tạm không thấy, có thể kiểm tra hình học độ sâu đồng bộ gần ô chỉ định.</text>
+<text x="70" y="715" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#18334B" text-anchor="start" style="font-size: 19.11px;">Nó chỉ cho biết "gần đó có hình học thoả điều kiện", không chứng minh lớp và danh tính táo; gắp bình thường không được dùng nhánh này để bỏ qua YOLO.</text>
+<text x="70" y="752" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#18334B" text-anchor="start">Giám sát độ mở gripper cũng chỉ thấy một phần dấu hiệu rơi vật, không bảo đảm phát hiện mọi lần tuột.</text>
+<rect x="45" y="815" width="1410" height="70" rx="15" fill="#FCEEEE" stroke="#B64444" stroke-width="2"/>
+<text x="70" y="859" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#B64444" text-anchor="start">Khi thất bại: huỷ action liên quan, dừng khung gầm, giữ cánh tay, tránh mở gripper vô điều kiện; hiện chưa có nhánh tự gắp lại.</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1060" viewBox="0 0 1600 1060" role="img" aria-labelledby="title desc">
+<title id="title">Hình 16-2 | Cấu trúc ba chuyên gia Motus: xử lý song song, trao đổi qua attention liên hợp</title><desc id="desc">Sơ đồ cấu trúc: ba chuyên gia không phải ba dịch vụ gọi lần lượt; giao diện vào, ra của G2 khớp cấu hình của chương.</desc>
+<rect width="1600" height="1060" fill="#F5F8FC"/>
+<text x="50.0" y="61.7" font-family="Noto Sans CJK SC, sans-serif" font-size="36" font-weight="700" fill="#18334B" style="font-size: 35.43px;">Hình 16-2 | Cấu trúc ba chuyên gia Motus: xử lý song song, trao đổi qua attention liên hợp</text>
+<text x="50.0" y="108.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#54697D">Sơ đồ cấu trúc: ba chuyên gia không phải ba dịch vụ gọi lần lượt; giao diện vào, ra của G2 khớp cấu hình của chương.</text>
+<rect x="50" y="150" width="470" height="135" rx="16" fill="#FFFFFF" stroke="#7452AE" stroke-width="2"/>
+<text x="70.0" y="189.1" font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#7452AE">Ảnh hiện tại + ngôn ngữ tác vụ</text>
+<text x="70.0" y="229.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Qwen3-VL: backbone VLM đóng băng</text>
+<text x="70.0" y="263.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Đặc trưng 2048 chiều → chiếu 512</text>
+<rect x="565" y="150" width="470" height="135" rx="16" fill="#FFFFFF" stroke="#087F8C" stroke-width="2"/>
+<text x="585.0" y="189.1" font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#087F8C">Ảnh hiện tại + nhiễu video</text>
+<text x="585.0" y="229.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Wan VAE mã hoá điều kiện ảnh</text>
+<text x="585.0" y="263.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Video sinh trong không gian tiềm ẩn</text>
+<rect x="1080" y="150" width="470" height="135" rx="16" fill="#FFFFFF" stroke="#BC641D" stroke-width="2"/>
+<text x="1100.0" y="189.1" font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#BC641D">Trạng thái đo + nhiễu động tác</text>
+<text x="1100.0" y="229.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Trạng thái: 16 chiều</text>
+<text x="1100.0" y="263.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Action chunk: 16 × 16</text>
+<polyline points="285,285 285,345" fill="none" stroke="#7452AE" stroke-width="3"/>
+<polygon points="285.0,345.0 279.0,333.5 291.0,333.5" fill="#7452AE"/>
+<rect x="50" y="345" width="470" height="135" rx="16" fill="#FFFFFF" stroke="#7452AE" stroke-width="2"/>
+<text x="70.0" y="384.1" font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#7452AE">Chuyên gia hiểu</text>
+<text x="70.0" y="424.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Độ rộng ẩn 512</text>
+<text x="70.0" y="458.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Đưa ngữ nghĩa ảnh vào sinh</text>
+<polyline points="285,480 285,555" fill="none" stroke="#7452AE" stroke-width="3"/>
+<polygon points="285.0,555.0 279.0,543.5 291.0,543.5" fill="#7452AE"/>
+<polyline points="325,555 325,480" fill="none" stroke="#7452AE" stroke-width="3"/>
+<polygon points="325.0,480.0 331.0,491.5 319.0,491.5" fill="#7452AE"/>
+<polyline points="800,285 800,345" fill="none" stroke="#087F8C" stroke-width="3"/>
+<polygon points="800.0,345.0 794.0,333.5 806.0,333.5" fill="#087F8C"/>
+<rect x="565" y="345" width="470" height="135" rx="16" fill="#FFFFFF" stroke="#087F8C" stroke-width="2"/>
+<text x="585.0" y="384.1" font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#087F8C">Chuyên gia video</text>
+<text x="585.0" y="424.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Backbone sinh video Wan2.2</text>
+<text x="585.0" y="458.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Đoán trường vận tốc của biến tiềm ẩn</text>
+<polyline points="800,480 800,555" fill="none" stroke="#087F8C" stroke-width="3"/>
+<polygon points="800.0,555.0 794.0,543.5 806.0,543.5" fill="#087F8C"/>
+<polyline points="840,555 840,480" fill="none" stroke="#087F8C" stroke-width="3"/>
+<polygon points="840.0,480.0 846.0,491.5 834.0,491.5" fill="#087F8C"/>
+<polyline points="1315,285 1315,345" fill="none" stroke="#BC641D" stroke-width="3"/>
+<polygon points="1315.0,345.0 1309.0,333.5 1321.0,333.5" fill="#BC641D"/>
+<rect x="1080" y="345" width="470" height="135" rx="16" fill="#FFFFFF" stroke="#BC641D" stroke-width="2"/>
+<text x="1100.0" y="384.1" font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#BC641D">Action expert</text>
+<text x="1100.0" y="424.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Độ rộng ẩn 1024</text>
+<text x="1100.0" y="458.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Đoán trường vận tốc động tác</text>
+<polyline points="1315,480 1315,555" fill="none" stroke="#BC641D" stroke-width="3"/>
+<polygon points="1315.0,555.0 1309.0,543.5 1321.0,543.5" fill="#BC641D"/>
+<polyline points="1355,555 1355,480" fill="none" stroke="#BC641D" stroke-width="3"/>
+<polygon points="1355.0,480.0 1361.0,491.5 1349.0,491.5" fill="#BC641D"/>
+<rect x="50" y="555" width="1500" height="130" rx="16" fill="#FFFFFF" stroke="#2463B5" stroke-width="2"/>
+<text x="70.0" y="594.1" font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#2463B5">Attention liên hợp MoT: mỗi tầng chia sẻ thông tin rồi về nhánh riêng tính toán</text>
+<text x="70.0" y="634.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Từng nhánh chiếu Q / K / V → trao đổi trong không gian attention chung → cắt kết quả → phần dư và mạng truyền thẳng riêng</text>
+<text x="70.0" y="668.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Mũi tên hai chiều là trao đổi thông tin, không có nghĩa ba chuyên gia dùng chung mọi tham số.</text>
+<rect x="50" y="770" width="470" height="135" rx="16" fill="#FFFFFF" stroke="#7452AE" stroke-width="2"/>
+<text x="70.0" y="809.1" font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#7452AE">Đường khác của ngôn ngữ tác vụ</text>
+<text x="70.0" y="849.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Đặc trưng văn bản UMT5</text>
+<text x="70.0" y="883.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Điều kiện của nhánh video</text>
+<rect x="565" y="770" width="470" height="135" rx="16" fill="#FFFFFF" stroke="#087F8C" stroke-width="2"/>
+<text x="585.0" y="809.1" font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#087F8C">Đầu ra video</text>
+<text x="585.0" y="849.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Đoán biến tiềm ẩn → VAE giải mã</text>
+<text x="585.0" y="883.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">8 frame ảnh RGB tương lai</text>
+<rect x="1080" y="770" width="470" height="135" rx="16" fill="#FFFFFF" stroke="#BC641D" stroke-width="2"/>
+<text x="1100.0" y="809.1" font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#BC641D">Đầu ra động tác</text>
+<text x="1100.0" y="849.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">16 mục tiêu khớp tuyệt đối</text>
+<text x="1100.0" y="883.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Mỗi mục tiêu 16 chiều</text>
+<polyline points="800,685 800,770" fill="none" stroke="#087F8C" stroke-width="3"/>
+<polygon points="800.0,770.0 794.0,758.5 806.0,758.5" fill="#087F8C"/>
+<polyline points="1315,685 1315,770" fill="none" stroke="#BC641D" stroke-width="3"/>
+<polygon points="1315.0,770.0 1309.0,758.5 1321.0,758.5" fill="#BC641D"/>
+<rect x="50" y="960" width="1500" height="62" rx="16" fill="#E8EFF7" stroke="#E8EFF7" stroke-width="2"/>
+<text x="72.0" y="998.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Hai đầu ra đến từ cùng một lần suy luận liên hợp; "trường vận tốc" là đại lượng toán của quá trình sinh, không phải vận tốc khớp.</text>
+</svg>

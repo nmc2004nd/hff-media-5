@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 640" width="1100" height="640" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1100" height="640" fill="#ffffff"/>
+  <text x="550" y="38" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Bản đồ kiến thức Chương 13: từ nguyên lý mô hình tới dẫn đường ngữ nghĩa có ràng buộc</text>
+
+  
+  <text x="40" y="82" font-size="16" font-weight="700" fill="#1d4ed8">Tầng nguyên lý (Phần 1~4)</text>
+  <rect x="40" y="95" width="235" height="120" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="157" y="125" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Phần 1: Mô hình ngôn ngữ</text>
+  <text x="157" y="152" text-anchor="middle" font-size="13" fill="#334155">next-token / Transformer</text>
+  <text x="157" y="174" text-anchor="middle" font-size="13" fill="#334155">Tiền huấn luyện → SFT → căn chỉnh</text>
+  <text x="157" y="196" text-anchor="middle" font-size="13" fill="#334155">Ảo giác và ba tầng ràng buộc</text>
+
+  <rect x="305" y="95" width="235" height="120" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="422" y="125" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Phần 2: Đa phương thức</text>
+  <text x="422" y="152" text-anchor="middle" font-size="13" fill="#334155">patch → token thị giác</text>
+  <text x="422" y="174" text-anchor="middle" font-size="13" fill="#334155">Căn ngữ nghĩa / không gian / tác vụ</text>
+  <text x="422" y="196" text-anchor="middle" font-size="13" fill="#334155">VLM ≠ bộ điều khiển thị giác</text>
+
+  <rect x="570" y="95" width="235" height="120" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="687" y="125" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Phần 3: Qwen3-VL</text>
+  <text x="687" y="152" text-anchor="middle" font-size="13" fill="#334155">MRoPE / DeepStack</text>
+  <text x="687" y="174" text-anchor="middle" font-size="13" fill="#334155">Processor và chat template</text>
+  <text x="687" y="196" text-anchor="middle" font-size="13" fill="#334155">Instruct vs Thinking</text>
+
+  <rect x="835" y="95" width="225" height="120" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="947" y="125" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Phần 4: Prompt</text>
+  <text x="947" y="152" text-anchor="middle" font-size="13" fill="#334155">Năm yếu tố và hợp đồng JSON</text>
+  <text x="947" y="174" text-anchor="middle" font-size="13" fill="#334155">Chống injection, quyền tối thiểu</text>
+  <text x="947" y="196" text-anchor="middle" font-size="13" fill="#334155">Luồng dữ liệu kín và hạ cấp</text>
+
+  <line x1="275" y1="155" x2="303" y2="155" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="540" y1="155" x2="568" y2="155" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="805" y1="155" x2="833" y2="155" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+
+  
+  <text x="40" y="270" font-size="16" font-weight="700" fill="#15803d">Tầng code (Phần 5, code/code_chapter13)</text>
+  <rect x="40" y="285" width="1020" height="200" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 4"/>
+
+  <rect x="60" y="305" width="180" height="70" rx="8" fill="#ecfdf5" stroke="#16a34a" stroke-width="2"/>
+  <text x="150" y="334" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Nhận thức</text>
+  <text x="150" y="358" text-anchor="middle" font-size="12" fill="#334155">sensors / perception / rgbd</text>
+
+  <rect x="290" y="305" width="180" height="70" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="380" y="334" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Quyết định ngữ nghĩa</text>
+  <text x="380" y="358" text-anchor="middle" font-size="12" fill="#334155">local_vlm.py (tiến trình con)</text>
+
+  <rect x="520" y="305" width="180" height="70" rx="8" fill="#ecfdf5" stroke="#16a34a" stroke-width="2"/>
+  <text x="610" y="334" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Đích và lập kế hoạch</text>
+  <text x="610" y="358" text-anchor="middle" font-size="12" fill="#334155">ros_bridge.py + Nav2</text>
+
+  <rect x="750" y="305" width="180" height="70" rx="8" fill="#ecfdf5" stroke="#16a34a" stroke-width="2"/>
+  <text x="840" y="334" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Khung gầm thực thi</text>
+  <text x="840" y="358" text-anchor="middle" font-size="12" fill="#334155">base_controller / kinematics</text>
+
+  <line x1="240" y1="340" x2="288" y2="340" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="470" y1="340" x2="518" y2="340" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="700" y1="340" x2="748" y2="340" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="60" y="400" width="870" height="60" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <text x="495" y="425" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">demo_vlm_navigation.py điều phối · config.py cấu hình · simulation.py scene</text>
+  <text x="495" y="447" text-anchor="middle" font-size="12" fill="#334155">Quét → bảng quan sát → VLM → kiểm tra → đích standoff → chờ Nav2 → dẫn đường → dừng xe</text>
+
+  
+  <line x1="157" y1="215" x2="380" y2="303" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+  <line x1="422" y1="215" x2="160" y2="303" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+  <line x1="687" y1="215" x2="400" y2="303" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+  <line x1="947" y1="215" x2="620" y2="303" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+
+  
+  <text x="40" y="530" font-size="16" font-weight="700" fill="#7c3aed">Tầng chạy (Phần 6): kiểm chứng phân tầng</text>
+  <rect x="40" y="545" width="320" height="60" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="200" y="570" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Tầng 1: --skip-vlm --perception-only</text>
+  <text x="200" y="592" text-anchor="middle" font-size="12" fill="#334155">Mô phỏng + nhận thức + từ khoá</text>
+  <rect x="390" y="545" width="320" height="60" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="550" y="570" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Tầng 2: --perception-only</text>
+  <text x="550" y="592" text-anchor="middle" font-size="12" fill="#334155">Thêm quyết định Qwen3-VL cục bộ</text>
+  <rect x="740" y="545" width="320" height="60" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="900" y="570" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Tầng 3: dẫn đường đầy đủ</text>
+  <text x="900" y="592" text-anchor="middle" font-size="12" fill="#334155">run_nav2.sh + run_demo.sh</text>
+  <line x1="360" y1="575" x2="388" y2="575" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="710" y1="575" x2="738" y2="575" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+</svg>

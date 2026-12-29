@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#5b6b82"/></marker>
+  </defs>
+  <rect width="1000" height="460" fill="#ffffff"/>
+  <text x="500" y="36" text-anchor="middle" font-size="21" font-weight="700" fill="#1f2d3d">Behavior cloning chỉ dùng demo thành công, cải tiến dựa trên kinh nghiệm dùng mọi kinh nghiệm</text>
+
+  
+  <rect x="25" y="60" width="460" height="370" rx="12" fill="#f8fafc" stroke="#c8d1dc"/>
+  <text x="255" y="90" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2d3d">(a) Behavior cloning (BC)</text>
+  <circle cx="80" cy="330" r="10" fill="#3b6fc4"/><text x="80" y="360" text-anchor="middle" font-size="13" fill="#1f2d3d">Điểm đầu</text>
+  <rect x="400" y="140" width="56" height="40" rx="4" fill="none" stroke="#2f9e57" stroke-width="2.5"/><text x="428" y="200" text-anchor="middle" font-size="13" fill="#2f9e57">hộp</text>
+  <path d="M80 330 C 180 250, 300 180, 420 162" stroke="#2f9e57" stroke-width="3" fill="none" marker-end="url(#a)"/>
+  <text x="250" y="200" font-size="13" fill="#2f9e57" style="font-size: 11.44px;"><tspan x="250" dy="-0.49em" style="font-size: 11.44px;">Quỹ đạo chuyên gia</tspan><tspan x="250" dy="1.0em" style="font-size: 11.44px;">(dữ liệu huấn luyện)</tspan></text>
+  <path d="M80 330 C 170 280, 240 280, 300 300" stroke="#d64545" stroke-width="2.5" stroke-dasharray="7 5" fill="none" marker-end="url(#a)"/>
+  <text x="320" y="306" font-size="13" fill="#d64545" style="font-size: 12.43px;">Triển khai bị lệch</text>
+  <text x="320" y="324" font-size="13" fill="#d64545" style="font-size: 9.22px;">→ trạng thái chưa thấy</text>
+  <text x="320" y="342" font-size="13" fill="#d64545">→ sai số tích luỹ</text>
+  <text x="45" y="405" font-size="13" fill="#5b6b82">Thất bại, phục hồi, tốc độ khác nhau đều bị bỏ phí</text>
+
+  
+  <rect x="515" y="60" width="460" height="370" rx="12" fill="#f8fafc" stroke="#c8d1dc"/>
+  <text x="745" y="90" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2d3d">(b) Cải tiến dựa trên kinh nghiệm</text>
+  <circle cx="570" cy="330" r="10" fill="#3b6fc4"/>
+  <rect x="890" y="140" width="56" height="40" rx="4" fill="none" stroke="#2f9e57" stroke-width="2.5"/>
+  <path d="M570 330 C 670 250, 790 180, 910 162" stroke="#2f9e57" stroke-width="3" fill="none" marker-end="url(#a)"/>
+  <text x="700" y="196" font-size="13" fill="#2f9e57">positive: tốt hơn kỳ vọng</text>
+  <path d="M570 330 C 650 290, 720 290, 760 300" stroke="#d64545" stroke-width="2.5" fill="none"/>
+  <text x="640" y="325" font-size="13" fill="#d64545">negative: xấu đi</text>
+  <path d="M760 300 C 800 260, 850 210, 905 175" stroke="#d9822b" stroke-width="3" fill="none" marker-end="url(#a)"/>
+  <text x="800" y="290" font-size="13" fill="#d9822b">Tự động sửa (ACTIVE)</text>
+  <text x="800" y="308" font-size="13" fill="#d9822b" style="font-size: 11.78px;">→ bắt buộc positive</text>
+  <text x="535" y="380" font-size="13" fill="#5b6b82">Value cho mỗi trạng thái một "điểm kỳ vọng", Advantage so</text>
+  <text x="535" y="400" font-size="13" fill="#5b6b82">kết quả thật của đoạn với kỳ vọng; thất bại thành phản ví dụ</text>
+</svg>

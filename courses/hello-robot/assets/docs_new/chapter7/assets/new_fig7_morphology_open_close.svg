@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 330" width="940" height="330" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+  <rect x="0" y="0" width="940" height="330" fill="#ffffff"/>
+  <text x="470" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#222">Tính tay hình thái học (một chiều, phần tử cấu trúc rộng 3): mở trước để bỏ điểm lẻ, đóng sau để lấp khe</text>
+
+  
+  <g font-size="11" fill="#777" text-anchor="middle">
+    <text x="222" y="62">0</text><text x="266" y="62">1</text><text x="310" y="62">2</text><text x="354" y="62">3</text>
+    <text x="398" y="62">4</text><text x="442" y="62">5</text><text x="486" y="62">6</text><text x="530" y="62">7</text>
+    <text x="574" y="62">8</text><text x="618" y="62">9</text><text x="662" y="62">10</text><text x="706" y="62">11</text>
+    <text x="750" y="62">12</text><text x="794" y="62">13</text>
+  </g>
+
+  
+  <text x="40" y="98" font-size="14" fill="#333">Mask gốc</text>
+  <g stroke="#999">
+    <rect x="200" y="72" width="44" height="40" fill="#fff"/><rect x="244" y="72" width="44" height="40" fill="#fff"/>
+    <rect x="288" y="72" width="44" height="40" fill="#333"/><rect x="332" y="72" width="44" height="40" fill="#fff"/>
+    <rect x="376" y="72" width="44" height="40" fill="#fff"/><rect x="420" y="72" width="44" height="40" fill="#333"/>
+    <rect x="464" y="72" width="44" height="40" fill="#333"/><rect x="508" y="72" width="44" height="40" fill="#333"/>
+    <rect x="552" y="72" width="44" height="40" fill="#fff"/><rect x="596" y="72" width="44" height="40" fill="#333"/>
+    <rect x="640" y="72" width="44" height="40" fill="#333"/><rect x="684" y="72" width="44" height="40" fill="#333"/>
+    <rect x="728" y="72" width="44" height="40" fill="#fff"/><rect x="772" y="72" width="44" height="40" fill="#fff"/>
+  </g>
+  <text x="310" y="130" text-anchor="middle" font-size="12" fill="#C0392B">Đốm nhiễu lẻ</text>
+  <text x="574" y="130" text-anchor="middle" font-size="12" fill="#C0392B">Khe</text>
+
+  
+  <text x="40" y="178" font-size="14" fill="#333">Sau phép mở</text>
+  <text x="40" y="196" font-size="11" fill="#777">(co→giãn)</text>
+  <g stroke="#999">
+    <rect x="200" y="152" width="44" height="40" fill="#fff"/><rect x="244" y="152" width="44" height="40" fill="#fff"/>
+    <rect x="288" y="152" width="44" height="40" fill="#fff"/><rect x="332" y="152" width="44" height="40" fill="#fff"/>
+    <rect x="376" y="152" width="44" height="40" fill="#fff"/><rect x="420" y="152" width="44" height="40" fill="#333"/>
+    <rect x="464" y="152" width="44" height="40" fill="#333"/><rect x="508" y="152" width="44" height="40" fill="#333"/>
+    <rect x="552" y="152" width="44" height="40" fill="#fff"/><rect x="596" y="152" width="44" height="40" fill="#333"/>
+    <rect x="640" y="152" width="44" height="40" fill="#333"/><rect x="684" y="152" width="44" height="40" fill="#333"/>
+    <rect x="728" y="152" width="44" height="40" fill="#fff"/><rect x="772" y="152" width="44" height="40" fill="#fff"/>
+  </g>
+  <text x="310" y="210" text-anchor="middle" font-size="12" fill="#2B6B2E">Đã xoá</text>
+
+  
+  <text x="40" y="258" font-size="14" fill="#333">Rồi phép đóng</text>
+  <text x="40" y="276" font-size="11" fill="#777">(giãn→co)</text>
+  <g stroke="#999">
+    <rect x="200" y="232" width="44" height="40" fill="#fff"/><rect x="244" y="232" width="44" height="40" fill="#fff"/>
+    <rect x="288" y="232" width="44" height="40" fill="#fff"/><rect x="332" y="232" width="44" height="40" fill="#fff"/>
+    <rect x="376" y="232" width="44" height="40" fill="#fff"/><rect x="420" y="232" width="44" height="40" fill="#333"/>
+    <rect x="464" y="232" width="44" height="40" fill="#333"/><rect x="508" y="232" width="44" height="40" fill="#333"/>
+    <rect x="552" y="232" width="44" height="40" fill="#333"/><rect x="596" y="232" width="44" height="40" fill="#333"/>
+    <rect x="640" y="232" width="44" height="40" fill="#333"/><rect x="684" y="232" width="44" height="40" fill="#333"/>
+    <rect x="728" y="232" width="44" height="40" fill="#fff"/><rect x="772" y="232" width="44" height="40" fill="#fff"/>
+  </g>
+  <text x="574" y="290" text-anchor="middle" font-size="12" fill="#2B6B2E">Đã lấp</text>
+  <text x="470" y="318" text-anchor="middle" font-size="12" fill="#555">Ô đen = tiền cảnh 255, ô trắng = nền 0. cv_utils.py dùng nhân 3×3, segmentation.py dùng nhân 5×5, hai chiều cũng tương tự</text>
+</svg>

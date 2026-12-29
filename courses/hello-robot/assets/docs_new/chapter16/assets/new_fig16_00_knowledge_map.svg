@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="560" fill="#ffffff"/>
+  <text x="500" y="34" text-anchor="middle" font-size="22" font-weight="bold" fill="#222">Bản đồ kiến thức Chương 16: từ khái niệm tới vòng kín G2</text>
+
+  
+  <rect x="30" y="70" width="210" height="96" rx="10" fill="#e8f1fb" stroke="#4a7fc1"/>
+  <text x="135" y="100" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4f8a">Phần 1</text>
+  <text x="135" y="124" text-anchor="middle" font-size="14" fill="#333">World model và VLA</text>
+  <text x="135" y="146" text-anchor="middle" font-size="14" fill="#333">Năm chế độ điều kiện</text>
+
+  <rect x="270" y="70" width="210" height="96" rx="10" fill="#e8f1fb" stroke="#4a7fc1"/>
+  <text x="375" y="100" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4f8a">Phần 2</text>
+  <text x="375" y="124" text-anchor="middle" font-size="14" fill="#333">Động tác tiềm ẩn</text>
+  <text x="375" y="146" text-anchor="middle" font-size="14" fill="#333">Optical flow → ít chiều</text>
+
+  <rect x="510" y="70" width="210" height="96" rx="10" fill="#e8f1fb" stroke="#4a7fc1"/>
+  <text x="615" y="100" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4f8a">Phần 3</text>
+  <text x="615" y="124" text-anchor="middle" font-size="14" fill="#333">MoT ba chuyên gia</text>
+  <text x="615" y="146" text-anchor="middle" font-size="14" fill="#333">Attention liên hợp</text>
+
+  <rect x="750" y="70" width="220" height="96" rx="10" fill="#e8f1fb" stroke="#4a7fc1"/>
+  <text x="860" y="100" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4f8a">Phần 4</text>
+  <text x="860" y="124" text-anchor="middle" font-size="14" fill="#333">Ba giai đoạn học</text>
+  <text x="860" y="146" text-anchor="middle" font-size="14" fill="#333">Flow matching liên hợp</text>
+
+  <line x1="240" y1="118" x2="268" y2="118" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="480" y1="118" x2="508" y2="118" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="720" y1="118" x2="748" y2="118" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+
+  
+  <rect x="150" y="230" width="300" height="96" rx="10" fill="#fdf0e2" stroke="#d98a2b"/>
+  <text x="300" y="260" text-anchor="middle" font-size="16" font-weight="bold" fill="#8a4f10">Phần 5: nối vào động tác thật G2</text>
+  <text x="300" y="284" text-anchor="middle" font-size="14" fill="#333">Tách qpos / command, căn thời gian</text>
+  <text x="300" y="306" text-anchor="middle" font-size="14" fill="#333">Học lại giao diện 16 chiều + LoRA</text>
+
+  <rect x="550" y="230" width="300" height="96" rx="10" fill="#fdf0e2" stroke="#d98a2b"/>
+  <text x="700" y="260" text-anchor="middle" font-size="16" font-weight="bold" fill="#8a4f10">Phần 6: cách đánh giá</text>
+  <text x="700" y="284" text-anchor="middle" font-size="14" fill="#333">Kiểm offline video + động tác</text>
+  <text x="700" y="306" text-anchor="middle" font-size="14" fill="#333">Vòng kín official đủ chunk</text>
+
+  <line x1="860" y1="166" x2="400" y2="228" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="450" y1="278" x2="548" y2="278" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+
+  
+  <text x="500" y="378" text-anchor="middle" font-size="15" fill="#555">Code tương ứng (code/code_chapter16)</text>
+  <rect x="30" y="396" width="180" height="120" rx="8" fill="#eef7ee" stroke="#4f9a57"/>
+  <text x="120" y="420" text-anchor="middle" font-size="14" font-weight="bold" fill="#2d6b33">Cấu hình, dữ liệu</text>
+  <text x="120" y="444" text-anchor="middle" font-size="12" fill="#333">settings.py</text>
+  <text x="120" y="462" text-anchor="middle" font-size="12" fill="#333">collect_data.py</text>
+  <text x="120" y="480" text-anchor="middle" font-size="12" fill="#333">prepare_data.py</text>
+  <text x="120" y="498" text-anchor="middle" font-size="12" fill="#333">data_utils.py</text>
+
+  <rect x="225" y="396" width="180" height="120" rx="8" fill="#eef7ee" stroke="#4f9a57"/>
+  <text x="315" y="420" text-anchor="middle" font-size="14" font-weight="bold" fill="#2d6b33">Thích ứng dữ liệu</text>
+  <text x="315" y="444" text-anchor="middle" font-size="12" fill="#333">g2_dataset_adapter.py</text>
+  <text x="315" y="462" text-anchor="middle" font-size="12" fill="#333">inspect_data.py</text>
+  <text x="315" y="480" text-anchor="middle" font-size="12" fill="#333">Motus/data/...</text>
+
+  <rect x="420" y="396" width="180" height="120" rx="8" fill="#eef7ee" stroke="#4f9a57"/>
+  <text x="510" y="420" text-anchor="middle" font-size="14" font-weight="bold" fill="#2d6b33">Mô hình, huấn luyện</text>
+  <text x="510" y="444" text-anchor="middle" font-size="12" fill="#333">Motus/models/motus.py</text>
+  <text x="510" y="462" text-anchor="middle" font-size="12" fill="#333">lora.py</text>
+  <text x="510" y="480" text-anchor="middle" font-size="12" fill="#333">train_stage3.py</text>
+  <text x="510" y="498" text-anchor="middle" font-size="12" fill="#333">train.sh</text>
+
+  <rect x="615" y="396" width="170" height="120" rx="8" fill="#eef7ee" stroke="#4f9a57"/>
+  <text x="700" y="420" text-anchor="middle" font-size="14" font-weight="bold" fill="#2d6b33">Suy luận</text>
+  <text x="700" y="444" text-anchor="middle" font-size="12" fill="#333">motus_runtime.py</text>
+  <text x="700" y="462" text-anchor="middle" font-size="12" fill="#333">infer_future.py</text>
+  <text x="700" y="480" text-anchor="middle" font-size="12" fill="#333">serve_policy.py</text>
+
+  <rect x="800" y="396" width="170" height="120" rx="8" fill="#eef7ee" stroke="#4f9a57"/>
+  <text x="885" y="420" text-anchor="middle" font-size="14" font-weight="bold" fill="#2d6b33">Chạy mô phỏng</text>
+  <text x="885" y="444" text-anchor="middle" font-size="12" fill="#333">evaluate.py</text>
+  <text x="885" y="462" text-anchor="middle" font-size="12" fill="#333">control.py</text>
+  <text x="885" y="480" text-anchor="middle" font-size="12" fill="#333">policy_rpc.py</text>
+  <text x="885" y="498" text-anchor="middle" font-size="12" fill="#333">task_runtime/</text>
+
+  <line x1="300" y1="326" x2="220" y2="394" stroke="#999" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+  <line x1="300" y1="326" x2="315" y2="394" stroke="#999" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+  <line x1="330" y1="326" x2="500" y2="394" stroke="#999" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+  <line x1="700" y1="326" x2="700" y2="394" stroke="#999" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+  <line x1="720" y1="326" x2="880" y2="394" stroke="#999" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+  <line x1="860" y1="166" x2="560" y2="394" stroke="#999" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+  <text x="500" y="545" text-anchor="middle" font-size="13" fill="#777">Lam: thuật toán Motus đầy đủ (dùng lại kết quả tiền huấn luyện); cam: thực hành G2; lục: module code</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="840" viewBox="0 0 1440 840" role="img" aria-labelledby="title desc">
+<title id="title">Hình 6-4｜"Xuống 2 cm" là theo hệ toạ độ nào?</title><desc id="desc">Dùng đích thế giới để nói ý định, rồi đổi sang hệ gốc cánh tay; đừng coi z thế giới là z của arm_base_link.</desc>
+<rect width="1440" height="840" fill="#F4F7FB"/>
+<defs>
+<marker id="a61758A" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#61758A"/></marker>
+<marker id="a2866B4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#2866B4"/></marker>
+<marker id="a168477" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#168477"/></marker>
+<marker id="aC57926" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#C57926"/></marker>
+<marker id="aD74B4B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#D74B4B"/></marker>
+</defs>
+<text x="40" y="54" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#18334B" text-anchor="start">Hình 6-4｜"Xuống 2 cm" là theo hệ toạ độ nào?</text>
+<text x="40" y="94" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#61758A" text-anchor="start">Dùng đích thế giới để nói ý định, rồi đổi sang hệ gốc cánh tay; đừng coi z thế giới là z của arm_base_link.</text>
+<rect x="40" y="145" width="410" height="265" rx="16" fill="white" stroke="#2866B4" stroke-width="2"/>
+<text x="60" y="180" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#2866B4" text-anchor="start">① Hệ thế giới W</text>
+<text x="60" y="215" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">Giả sử TCP hiện tại:</text>
+<text x="60" y="245" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">(1.27, −0.30, 1.08) m</text>
+<text x="60" y="275" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">Muốn tới:</text>
+<text x="60" y="305" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">(1.27, −0.30, 1.06) m</text>
+<text x="60" y="335" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">Dịch chuyển: (0, 0, −0.02) m</text>
+<rect x="515" y="145" width="410" height="265" rx="16" fill="white" stroke="#168477" stroke-width="2"/>
+<text x="535" y="180" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#168477" text-anchor="start">② Hệ gốc cánh tay A</text>
+<text x="535" y="215" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">Đọc pose arm_base_link</text>
+<text x="535" y="245" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">world_to_arm()</text>
+<text x="535" y="275" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">Vị trí: trừ gốc rồi xoay trục</text>
+<text x="535" y="305" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">Hướng: đổi sang cùng hệ</text>
+<text x="535" y="335" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">Không chỉ đổi vị trí mà bỏ hướng</text>
+<path d="M450 277 H515" fill="none" stroke="#2866B4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2866B4)"/>
+<rect x="990" y="145" width="410" height="265" rx="16" fill="white" stroke="#C57926" stroke-width="2"/>
+<text x="1010" y="180" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#C57926" text-anchor="start">③ Dựng action trong hệ A</text>
+<text x="1010" y="215" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">relative_joint：</text>
+<text x="1010" y="245" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">IK đích − góc khớp hiện tại</text>
+<text x="1010" y="275" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">delta_ee：</text>
+<text x="1010" y="305" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">Vị trí đích − vị trí FK hiện tại</text>
+<text x="1010" y="335" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">Hiệu xoay → vector xoay hệ gốc</text>
+<path d="M925 277 H990" fill="none" stroke="#168477" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a168477)"/>
+<rect x="40" y="455" width="690" height="235" rx="16" fill="white" stroke="#2866B4" stroke-width="2"/>
+<text x="65" y="495" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#2866B4" text-anchor="start">Gốc cố định: dịch chuyển chỉ cần xoay trục</text>
+<text x="65" y="543" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#18334B" text-anchor="start">Δp_A = chuyển vị của R_WA × Δp_W</text>
+<text x="65" y="584" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Vị trí tuyệt đối phải trừ gốc; dịch chuyển thì không.</text>
+<text x="65" y="625" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#61758A" text-anchor="start">Ví dụ số chỉ nói đích thế giới, không giả định hướng trục thật.</text>
+<rect x="770" y="455" width="630" height="235" rx="16" fill="white" stroke="#168477" stroke-width="2"/>
+<text x="795" y="495" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#168477" text-anchor="start">Hệ dụng cụ T: xoay cùng gripper</text>
+<text x="795" y="540" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Tư thế gắp của chương: +z của TCP hướng xuống.</text>
+<text x="795" y="578" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#168477" text-anchor="start">Nhưng dp / dr của delta_ee không phải gia số hệ dụng cụ!</text>
+<text x="795" y="616" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">dr = 0: giữ hướng hiện tại, không phải về tư thế không.</text>
+<text x="40" y="772" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#61758A" text-anchor="start">W: thế giới; A: arm_base_link; T: gripper_r_center_link. R_WA là phép xoay của A so với W.</text>
+<text x="40" y="800" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#61758A" text-anchor="start">Đổi toạ độ dùng pose thật lúc chạy; khung gầm đi rồi thì phải đọc lại, không dùng biến đổi gốc cũ.</text>
+</svg>

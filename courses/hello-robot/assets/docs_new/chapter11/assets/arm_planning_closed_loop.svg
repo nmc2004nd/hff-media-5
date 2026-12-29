@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L10,3 L0,6 Z" fill="#334155"/></marker>
+    <style>.title{font:700 28px sans-serif;fill:#0f172a}.box{fill:#f8fafc;stroke:#2563eb;stroke-width:2;rx:16}.safe{fill:#ecfdf5;stroke:#16a34a;stroke-width:2}.exec{fill:#fff7ed;stroke:#ea580c;stroke-width:2}.txt{font:20px sans-serif;fill:#0f172a}.small{font:16px sans-serif;fill:#475569}.arrow{stroke:#334155;stroke-width:3;fill:none;marker-end:url(#arrow)}</style>
+  </defs>
+  <rect width="1200" height="600" fill="#f8fafc"/>
+  <text x="600" y="42" text-anchor="middle" class="title">Vòng kín lập kế hoạch chuyển động và thực thi của cánh tay robot</text>
+  <rect x="35" y="95" width="190" height="100" class="box"/><text x="130" y="132" text-anchor="middle" class="txt">Mục tiêu tác vụ</text><text x="130" y="164" text-anchor="middle" class="small" style="font-size: 15.25px;">Pose đầu cuối / đích khớp</text>
+  <rect x="275" y="95" width="190" height="100" class="box"/><text x="370" y="132" text-anchor="middle" class="txt">Động học nghịch</text><text x="370" y="164" text-anchor="middle" class="small">Được ứng viên q_goal</text>
+  <rect x="515" y="95" width="190" height="100" class="safe"/><text x="610" y="132" text-anchor="middle" class="txt" style="font-size: 17.6px;">Lập kế hoạch va chạm</text><text x="610" y="164" text-anchor="middle" class="small" style="font-size: 13.03px;">Giới hạn + scene + tự va chạm</text>
+  <rect x="755" y="95" width="190" height="100" class="safe"/><text x="850" y="132" text-anchor="middle" class="txt">Tối ưu đường đi</text><text x="850" y="164" text-anchor="middle" class="small" style="font-size: 13.69px;">Rút ngắn / mượt / lấy mẫu lại</text>
+  <rect x="995" y="95" width="170" height="100" class="safe"/><text x="1080" y="132" text-anchor="middle" class="txt" style="font-size: 17.6px;"><tspan x="1080" dy="-0.49em" style="font-size: 17.6px;">Tham số hoá</tspan><tspan x="1080" dy="1.0em" style="font-size: 17.6px;">thời gian</tspan></text><text x="1080" y="164" text-anchor="middle" class="small">Vị trí, tốc độ, thời gian</text>
+  <path d="M225 145 H270" class="arrow"/><path d="M465 145 H510" class="arrow"/><path d="M705 145 H750" class="arrow"/><path d="M945 145 H990" class="arrow"/>
+  <rect x="790" y="285" width="250" height="105" class="exec"/><text x="915" y="325" text-anchor="middle" class="txt" style="font-size: 19.54px;">Bộ thực thi / cầu điều khiển</text><text x="915" y="356" text-anchor="middle" class="small" style="font-size: 14.3px;">FollowJointTrajectory hoặc drive khớp</text>
+  <rect x="455" y="285" width="250" height="105" class="exec"/><text x="580" y="325" text-anchor="middle" class="txt" style="font-size: 17.6px;"><tspan x="580" dy="-0.49em" style="font-size: 17.6px;">Cánh tay và mô</tspan><tspan x="580" dy="1.0em" style="font-size: 17.6px;">phỏng / phần cứng</tspan></text><text x="580" y="356" text-anchor="middle" class="small" style="font-size: 13.75px;">Động cơ, bộ điều khiển khớp, hệ vật lý</text>
+  <rect x="120" y="285" width="250" height="105" class="box"/><text x="245" y="325" text-anchor="middle" class="txt">Phản hồi trạng thái</text><text x="245" y="356" text-anchor="middle" class="small">joint_states、TF、Planning Scene</text>
+  <path d="M1080 195 V240 H915 V280" class="arrow"/><path d="M790 337 H710" class="arrow"/><path d="M455 337 H375" class="arrow"/><path d="M245 285 V235 H610 V200" class="arrow"/>
+  <rect x="105" y="465" width="990" height="82" fill="#eef2ff" stroke="#6366f1" stroke-width="2" rx="14"/>
+  <text x="600" y="498" text-anchor="middle" class="txt">Kết luận then chốt: lập kế hoạch thành công không bằng thực thi thành công</text>
+  <text x="600" y="529" text-anchor="middle" class="small" style="font-size: 15.26px;">Tầng lập kế hoạch trả lời "có tìm được quỹ đạo an toàn không", tầng thực thi còn phải kiểm chứng kết nối controller, phản hồi thật và sai số cuối</text>
+</svg>

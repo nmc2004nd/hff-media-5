@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="306" viewBox="0 0 640 306">
+<title>Đầu vào, điều kiện và kết quả của một lần gọi gắp</title>
+<defs>
+<marker id="ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 8 5 L 0 9 z" fill="#4c5f79"/></marker>
+<marker id="accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 8 5 L 0 9 z" fill="#164bc4"/></marker>
+<marker id="red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 8 5 L 0 9 z" fill="#a3362e"/></marker>
+<marker id="blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 8 5 L 0 9 z" fill="#385984"/></marker>
+</defs>
+<g font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+<rect x="1" y="1" width="638" height="304" rx="18" fill="#f5f8fe" stroke="#dbe4ef"/>
+<rect x="24" y="21" width="184" height="68" rx="12" fill="#eef2f8" stroke="#b3c4db"/>
+<text x="116.0" y="51.0" text-anchor="middle" font-size="23" font-weight="680" fill="#385984" style="font-size: 22.53px;">Yêu cầu grasp()</text>
+<text x="116.0" y="77.0" text-anchor="middle" font-size="20" font-weight="500" fill="#385984" style="font-size: 14.94px;">Dùng trạng thái hiện tại</text>
+<polyline points="215,55 253,55" fill="none" stroke="#4c5f79" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ink)"/>
+<rect x="261" y="21" width="355" height="68" rx="12" fill="#faf0d9" stroke="#d4b776"/>
+<text x="438.5" y="51.0" text-anchor="middle" font-size="23" font-weight="680" fill="#77520c">Kiểm tra tiên quyết</text>
+<text x="438.5" y="77.0" text-anchor="middle" font-size="20" font-weight="500" fill="#77520c">Tay trống, gần khối</text>
+<polyline points="390,96 390,121 169,121 169,153" fill="none" stroke="#164bc4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#accent)"/>
+<polyline points="487,96 487,153" fill="none" stroke="#a3362e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#red)"/>
+<rect x="24" y="160" width="287" height="76" rx="12" fill="#eaf2ff" stroke="#a9c4f6"/>
+<text x="167.5" y="194.0" text-anchor="middle" font-size="23" font-weight="680" fill="#164bc4">Thử gắp</text>
+<text x="167.5" y="220.0" text-anchor="middle" font-size="20" font-weight="500" fill="#164bc4">Thành công thì bật gắn vật</text>
+<rect x="329" y="160" width="287" height="76" rx="12" fill="#fbe9e6" stroke="#e1aaa2"/>
+<text x="472.5" y="194.0" text-anchor="middle" font-size="23" font-weight="680" fill="#a3362e">Không thoả điều kiện</text>
+<text x="472.5" y="220.0" text-anchor="middle" font-size="20" font-weight="500" fill="#a3362e">Trả về lý do thất bại</text>
+<text x="320" y="278" text-anchor="middle" font-size="23" font-weight="650" fill="#14243b">Trả về ok, observation hiện tại, kèm error nếu hỏng</text>
+</g></svg>

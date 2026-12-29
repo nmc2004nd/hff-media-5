@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="660" fill="#ffffff"/>
+  <text x="600" y="38" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Bản đồ kiến thức Chương 11: từ "tới được" đến "thực thi an toàn được"</text>
+
+  
+  <text x="30" y="82" font-size="15" fill="#64748b">Tầng nguyên lý</text>
+  <g font-size="15" fill="#0f172a">
+    <rect x="30" y="95" width="205" height="110" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="132" y="125" text-anchor="middle" font-weight="700" font-size="16">Phần 1</text>
+    <text x="132" y="150" text-anchor="middle" style="font-size: 12.63px;">Bài toán lập kế hoạch và quy trình</text>
+    <text x="132" y="175" text-anchor="middle" font-size="13" fill="#475569">IK / đường / quỹ đạo / điều khiển</text>
+
+    <rect x="265" y="95" width="205" height="110" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+    <text x="367" y="125" text-anchor="middle" font-weight="700" font-size="16">Phần 2</text>
+    <text x="367" y="150" text-anchor="middle" style="font-size: 14.14px;">C-space và phát hiện va chạm</text>
+    <text x="367" y="175" text-anchor="middle" font-size="13" fill="#475569">Capsule + AABB / kiểm tra cạnh</text>
+
+    <rect x="500" y="95" width="205" height="110" rx="12" fill="#ecfdf5" stroke="#16a34a" stroke-width="2"/>
+    <text x="602" y="125" text-anchor="middle" font-weight="700" font-size="16">Phần 3</text>
+    <text x="602" y="150" text-anchor="middle">Lấy mẫu và sửa cục bộ</text>
+    <text x="602" y="175" text-anchor="middle" font-size="13" fill="#475569">RRT / RRT-Connect / PRM / RRT*</text>
+
+    <rect x="735" y="95" width="205" height="110" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+    <text x="837" y="125" text-anchor="middle" font-weight="700" font-size="16">Phần 4</text>
+    <text x="837" y="150" text-anchor="middle">Tối ưu, bám quỹ đạo</text>
+    <text x="837" y="175" text-anchor="middle" font-size="13" fill="#475569" style="font-size: 12.36px;">Rút ngắn / bậc năm / bảo vệ sai số</text>
+
+    <rect x="970" y="95" width="205" height="110" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+    <text x="1072" y="125" text-anchor="middle" font-weight="700" font-size="16">Phần 5</text>
+    <text x="1072" y="150" text-anchor="middle">Framework MoveIt 2</text>
+    <text x="1072" y="175" text-anchor="middle" font-size="13" fill="#475569">move_group / scene / controller</text>
+  </g>
+  <g stroke="#475569" stroke-width="2" fill="none" marker-end="url(#arr)">
+    <path d="M235 150 H262"/>
+    <path d="M470 150 H497"/>
+    <path d="M705 150 H732"/>
+    <path d="M940 150 H967"/>
+  </g>
+
+  
+  <text x="30" y="262" font-size="15" fill="#64748b">Tầng code: code/code_chapter11_1 (tự viết, không dùng MoveIt 2)</text>
+  <g font-size="13" fill="#0f172a">
+    <rect x="30" y="275" width="205" height="120" rx="10" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="132" y="302" text-anchor="middle">config.py</text>
+    <text x="132" y="326" text-anchor="middle">arm_model.py</text>
+    <text x="132" y="350" text-anchor="middle">demo_pick_red.py</text>
+    <text x="132" y="374" text-anchor="middle" fill="#64748b">Điểm tác vụ và luồng chính</text>
+
+    <rect x="265" y="275" width="205" height="120" rx="10" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="367" y="302" text-anchor="middle">collision.py</text>
+    <text x="367" y="326" text-anchor="middle">perception.py</text>
+    <text x="367" y="350" text-anchor="middle">rgbd_geometry.py</text>
+    <text x="367" y="374" text-anchor="middle" fill="#64748b">Nguồn vật cản, xét va chạm</text>
+
+    <rect x="500" y="275" width="205" height="120" rx="10" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="602" y="302" text-anchor="middle">motion_planner.py</text>
+    <text x="602" y="326" text-anchor="middle">local_avoidance.py</text>
+    <text x="602" y="374" text-anchor="middle" fill="#64748b">RRT-Connect, sửa cửa sổ</text>
+
+    <rect x="735" y="275" width="205" height="120" rx="10" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="837" y="302" text-anchor="middle">trajectory_optimizer.py</text>
+    <text x="837" y="326" text-anchor="middle">trajectory_tracker.py</text>
+    <text x="837" y="350" text-anchor="middle">gripper.py</text>
+    <text x="837" y="374" text-anchor="middle" fill="#64748b">Quỹ đạo thời gian, bám khớp</text>
+  </g>
+
+  
+  <text x="30" y="452" font-size="15" fill="#64748b">Tầng code: code/code_chapter11_2 (ROS 2 Humble + MoveIt 2)</text>
+  <g font-size="13" fill="#0f172a">
+    <rect x="265" y="465" width="440" height="120" rx="10" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="485" y="492" text-anchor="middle">urdf/g2_right_arm.urdf.xacro · srdf/g2_right_arm.srdf</text>
+    <text x="485" y="516" text-anchor="middle">perception.py · robot_self_filter.py → sensors_3d.yaml</text>
+    <text x="485" y="540" text-anchor="middle">src/planning_scene.cpp (thêm / bỏ / gắn vật đỏ)</text>
+    <text x="485" y="564" text-anchor="middle" fill="#64748b">Mô hình và planning scene</text>
+
+    <rect x="735" y="465" width="440" height="120" rx="10" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="955" y="492" text-anchor="middle">ompl_planning.yaml · kinematics.yaml · joint_limits.yaml</text>
+    <text x="955" y="516" text-anchor="middle">src/local_replanner.cpp · src/pick_red.cpp</text>
+    <text x="955" y="540" text-anchor="middle">moveit_controllers.yaml · src/isaac_controller_bridge.cpp</text>
+    <text x="955" y="564" text-anchor="middle" fill="#64748b">Pipeline lập kế hoạch và thực thi quỹ đạo</text>
+  </g>
+
+  <g stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 5" fill="none">
+    <path d="M132 205 V275"/>
+    <path d="M367 205 V275"/>
+    <path d="M602 205 V275"/>
+    <path d="M837 205 V275"/>
+    <path d="M1072 205 V465"/>
+    <path d="M367 395 V465"/>
+  </g>
+
+  <rect x="30" y="610" width="1145" height="36" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="602" y="634" text-anchor="middle" font-size="14" fill="#334155">Phần 6 đọc hai bộ code theo thứ tự thực thi; phần 7 cho lệnh build, lệnh chạy và ảnh kết quả</text>
+</svg>

@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="900" viewBox="0 0 1500 900" role="img" aria-labelledby="title desc">
+<title id="title">Hình 12-5 | Từ một khung phát hiện tới tư thế gắp cánh tay thử được</title><desc id="desc">Gắp bình thường phải có phát hiện táo YOLO hợp lệ trước; dưới đây là xử lý hình học với mặt bàn đã biết, không phải phân đoạn thực thể.</desc>
+<rect width="1500" height="900" fill="#F5F8FC"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#69788A"/></marker><marker id="green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#17816E"/></marker><marker id="blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2463B5"/></marker></defs>
+<text x="45" y="58" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="700" fill="#18334B" text-anchor="start">Hình 12-5 | Từ một khung phát hiện tới tư thế gắp cánh tay thử được</text>
+<text x="45" y="100" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#69788A" text-anchor="start">Gắp bình thường phải có phát hiện táo YOLO hợp lệ trước; dưới đây là xử lý hình học với mặt bàn đã biết, không phải phân đoạn thực thể.</text>
+<rect x="45" y="145" width="425" height="130" rx="15" fill="white" stroke="#2463B5" stroke-width="2"/>
+<text x="65" y="182" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#2463B5" text-anchor="start">① Tìm khung táo</text>
+<text x="65" y="218" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">RGB + YOLO: chỉ chọn apple</text>
+<text x="65" y="249" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Trong khung vẫn có thể có nền mặt bàn</text>
+<rect x="535" y="145" width="425" height="130" rx="15" fill="white" stroke="#2463B5" stroke-width="2"/>
+<text x="555" y="182" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#2463B5" text-anchor="start">② Chiếu ngược và đổi toạ độ</text>
+<text x="555" y="218" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Độ sâu hợp lệ trong khung + nội tham số</text>
+<text x="555" y="249" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start" style="font-size: 19.86px;">TF cùng frame: điểm camera → điểm odom</text>
+<rect x="1025" y="145" width="425" height="130" rx="15" fill="white" stroke="#17816E" stroke-width="2"/>
+<text x="1045" y="182" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#17816E" text-anchor="start">③ Lọc hình học</text>
+<text x="1045" y="218" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Phạm vi bàn / dải độ cao / điểm ngoại lai</text>
+<text x="1045" y="249" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Kiểm tra số điểm và độ trải, bỏ nền</text>
+<path d="M470 210 H533" fill="none" stroke="#69788A" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M960 210 H1023" fill="none" stroke="#69788A" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="70" y="315" width="370" height="215" rx="15" fill="#EEE4D5" stroke="#C7A988" stroke-width="2"/>
+<circle cx="240" cy="408" r="20" fill="#D75B59" stroke="none" stroke-width="2"/>
+<path d="M240 391 q0 -14 12 -16" fill="none" stroke="#17816E" stroke-width="3"/>
+<text x="240" y="415" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="white" text-anchor="middle"/>
+<rect x="174" y="350" width="135" height="120" rx="0" fill="none" stroke="#2463B5" stroke-width="2"/>
+<text x="185" y="338" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="700" fill="#2463B5" text-anchor="start">apple</text>
+<text x="95" y="505" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#BC641D" text-anchor="start" style="font-size: 18.48px;"><tspan x="95" dy="-0.49em" style="font-size: 18.48px;">Khung phát hiện ≠ đám</tspan><tspan x="95" dy="1.0em" style="font-size: 18.48px;">mây điểm thuần táo</tspan></text>
+<rect x="560" y="315" width="370" height="215" rx="15" fill="#EAF1FC" stroke="#2463B5" stroke-width="2"/>
+<circle cx="655" cy="353" r="3.8" fill="#A6B4C4" stroke="none" stroke-width="2"/>
+<circle cx="655" cy="374" r="3.8" fill="#A6B4C4" stroke="none" stroke-width="2"/>
+<circle cx="655" cy="395" r="3.8" fill="#A6B4C4" stroke="none" stroke-width="2"/>
+<circle cx="655" cy="416" r="3.8" fill="#A6B4C4" stroke="none" stroke-width="2"/>
+<circle cx="655" cy="437" r="3.8" fill="#A6B4C4" stroke="none" stroke-width="2"/>
+<circle cx="655" cy="458" r="3.8" fill="#A6B4C4" stroke="none" stroke-width="2"/>
+<circle cx="681" cy="353" r="3.8" fill="#A6B4C4" stroke="none" stroke-width="2"/>
+<circle cx="681" cy="374" r="3.8" fill="#2463B5" stroke="none" stroke-width="2"/>
+<circle cx="681" cy="395" r="3.8" fill="#2463B5" stroke="none" stroke-width="2"/>
+<circle cx="681" cy="416" r="3.8" fill="#2463B5" stroke="none" stroke-width="2"/>
+<circle cx="681" cy="437" r="3.8" fill="#2463B5" stroke="none" stroke-width="2"/>
+<circle cx="681" cy="458" r="3.8" fill="#A6B4C4" stroke="none" stroke-width="2"/>
+<circle cx="707" cy="353" r="3.8" fill="#2463B5" stroke="none" stroke-width="2"/>
+<circle cx="707" cy="374" r="3.8" fill="#2463B5" stroke="none" stroke-width="2"/>
+<circle cx="707" cy="395" r="3.8" fill="#2463B5" stroke="none" stroke-width="2"/>
+<circle cx="707" cy="416" r="3.8" fill="#2463B5" stroke="none" stroke-width="2"/>
+<circle cx="707" cy="437" r="3.8" fill="#2463B5" stroke="none" stroke-width="2"/>
+<circle cx="707" cy="458" r="3.8" fill="#2463B5" stroke="none" stroke-width="2"/>
+<circle cx="733" cy="353" r="3.8" fill="#2463B5" stroke="none" stroke-width="2"/>
+<circle cx="733" cy="374" r="3.8" fill="#2463B5" stroke="none" stroke-width="2"/>
+<circle cx="733" cy="395" r="3.8" fill="#2463B5" stroke="none" stroke-width="2"/>
+<circle cx="733" cy="416" r="3.8" fill="#2463B5" stroke="none" stroke-width="2"/>
+<circle cx="733" cy="437" r="3.8" fill="#2463B5" stroke="none" stroke-width="2"/>
+<circle cx="733" cy="458" r="3.8" fill="#2463B5" stroke="none" stroke-width="2"/>
+<circle cx="759" cy="353" r="3.8" fill="#2463B5" stroke="none" stroke-width="2"/>
+<circle cx="759" cy="374" r="3.8" fill="#2463B5" stroke="none" stroke-width="2"/>
+<circle cx="759" cy="395" r="3.8" fill="#2463B5" stroke="none" stroke-width="2"/>
+<circle cx="759" cy="416" r="3.8" fill="#2463B5" stroke="none" stroke-width="2"/>
+<circle cx="759" cy="437" r="3.8" fill="#2463B5" stroke="none" stroke-width="2"/>
+<circle cx="759" cy="458" r="3.8" fill="#2463B5" stroke="none" stroke-width="2"/>
+<circle cx="785" cy="353" r="3.8" fill="#A6B4C4" stroke="none" stroke-width="2"/>
+<circle cx="785" cy="374" r="3.8" fill="#2463B5" stroke="none" stroke-width="2"/>
+<circle cx="785" cy="395" r="3.8" fill="#2463B5" stroke="none" stroke-width="2"/>
+<circle cx="785" cy="416" r="3.8" fill="#2463B5" stroke="none" stroke-width="2"/>
+<circle cx="785" cy="437" r="3.8" fill="#2463B5" stroke="none" stroke-width="2"/>
+<circle cx="785" cy="458" r="3.8" fill="#A6B4C4" stroke="none" stroke-width="2"/>
+<circle cx="811" cy="353" r="3.8" fill="#A6B4C4" stroke="none" stroke-width="2"/>
+<circle cx="811" cy="374" r="3.8" fill="#A6B4C4" stroke="none" stroke-width="2"/>
+<circle cx="811" cy="395" r="3.8" fill="#A6B4C4" stroke="none" stroke-width="2"/>
+<circle cx="811" cy="416" r="3.8" fill="#A6B4C4" stroke="none" stroke-width="2"/>
+<circle cx="811" cy="437" r="3.8" fill="#A6B4C4" stroke="none" stroke-width="2"/>
+<circle cx="811" cy="458" r="3.8" fill="#A6B4C4" stroke="none" stroke-width="2"/>
+<text x="585" y="505" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#2463B5" text-anchor="start">Biến "vị trí pixel" thành "vị trí 3D"</text>
+<rect x="1050" y="315" width="370" height="215" rx="15" fill="#E0F3EC" stroke="#17816E" stroke-width="2"/>
+<circle cx="1186" cy="383" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1186" cy="399" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1186" cy="415" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1202" cy="367" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1202" cy="383" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1202" cy="399" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1202" cy="415" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1202" cy="431" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1218" cy="351" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1218" cy="367" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1218" cy="383" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1218" cy="399" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1218" cy="415" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1218" cy="431" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1218" cy="447" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1234" cy="351" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1234" cy="367" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1234" cy="383" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1234" cy="399" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1234" cy="415" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1234" cy="431" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1234" cy="447" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1250" cy="351" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1250" cy="367" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1250" cy="383" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1250" cy="399" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1250" cy="415" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1250" cy="431" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1250" cy="447" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1266" cy="367" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1266" cy="383" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1266" cy="399" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1266" cy="415" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1266" cy="431" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1282" cy="383" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1282" cy="399" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<circle cx="1282" cy="415" r="4" fill="#17816E" stroke="none" stroke-width="2"/>
+<text x="1075" y="505" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#17816E" text-anchor="start" style="font-size: 18.15px;">Giữ điểm hình học hợp lệ của bề mặt vật</text>
+<path d="M1238 530 V588" fill="none" stroke="#17816E" stroke-width="3" marker-end="url(#green)"/>
+<rect x="1025" y="590" width="425" height="160" rx="15" fill="white" stroke="#17816E" stroke-width="2"/>
+<text x="1045" y="627" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#17816E" text-anchor="start">④ Đề xuất ứng viên gripper</text>
+<text x="1045" y="663" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Hướng định sẵn + hướng suy từ PCA</text>
+<text x="1045" y="694" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start" style="font-size: 19.96px;">Tối đa 6, lọc theo bề rộng và điều kiện khác</text>
+<text x="1045" y="725" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Xuất pose TCP trong odom</text>
+<rect x="535" y="590" width="425" height="160" rx="15" fill="white" stroke="#2463B5" stroke-width="2"/>
+<text x="555" y="627" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#2463B5" text-anchor="start">⑤ IK: khớp có tới được không?</text>
+<text x="555" y="663" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Sinh pose tiền gắp cho ứng viên</text>
+<text x="555" y="694" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">KDL tìm đích bảy khớp tay phải</text>
+<text x="555" y="725" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start" style="font-size: 18.42px;">Ứng viên hình học không bảo đảm khớp với tới</text>
+<rect x="45" y="590" width="425" height="160" rx="15" fill="white" stroke="#2463B5" stroke-width="2"/>
+<text x="65" y="627" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#2463B5" text-anchor="start">⑥ Lập kế hoạch, rồi thực thi</text>
+<text x="65" y="663" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start" style="font-size: 18.45px;">RRTConnect tìm đường trong không gian khớp</text>
+<text x="65" y="694" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start" style="font-size: 19.79px;">Lập kế hoạch thành công mới chạy quỹ đạo</text>
+<text x="65" y="725" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start" style="font-size: 17.75px;">Vẫn theo ranh giới cấu hình va chạm của chương</text>
+<path d="M1025 670 H962" fill="none" stroke="#69788A" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M535 670 H472" fill="none" stroke="#69788A" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="45" y="807" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#BC641D" text-anchor="start">Nhận thức lần hai ở bàn xa: loại tấm nhận và vùng gần mép, tránh coi quả táo A vừa đặt là mục tiêu cần gắp.</text>
+<text x="45" y="852" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#BC641D" text-anchor="start">Đọc hình: phát hiện trả lời "ở đâu", ứng viên trả lời "kẹp thế nào", IK trả lời "với tới không", lập kế hoạch trả lời "đi tới thế nào".</text>
+</svg>

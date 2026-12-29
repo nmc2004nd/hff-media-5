@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 620" width="1100" height="620" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1100" height="620" fill="#ffffff"/>
+  <text x="550" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Ba cửa chặn quyết định: tiến trình con VLM → validate_decision → kiểm tra ứng viên</text>
+
+  
+  <rect x="380" y="60" width="340" height="50" rx="25" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="550" y="91" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">--skip-vlm?</text>
+
+  <line x1="380" y1="85" x2="200" y2="85" stroke="#475569" stroke-width="2"/>
+  <line x1="200" y1="85" x2="200" y2="138" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="290" y="77" text-anchor="middle" font-size="13" fill="#334155">Có (gỡ lỗi)</text>
+  <rect x="60" y="140" width="280" height="60" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="200" y="166" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">keyword_target()</text>
+  <text x="200" y="188" text-anchor="middle" font-size="12" fill="#334155">reason="Chế độ gỡ lỗi: khớp từ khoá màu"</text>
+
+  <line x1="550" y1="110" x2="550" y2="138" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="565" y="130" font-size="13" fill="#334155">Chưa</text>
+  <rect x="400" y="140" width="300" height="60" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="550" y="166" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">run_local_vlm(): tiến trình con</text>
+  <text x="550" y="188" text-anchor="middle" font-size="12" fill="#334155">local_vlm.py → vlm_decision.json</text>
+
+  
+  <line x1="700" y1="170" x2="778" y2="170" stroke="#dc2626" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="740" y="160" text-anchor="middle" font-size="12" fill="#dc2626">Ngoại lệ</text>
+  <rect x="780" y="130" width="290" height="80" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="925" y="154" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">OSError / SubprocessError /</text>
+  <text x="925" y="174" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">JSONDecodeError</text>
+  <text x="925" y="196" text-anchor="middle" font-size="12" fill="#334155">→ keyword_target() thử hạ cấp an toàn</text>
+  <line x1="925" y1="210" x2="925" y2="248" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="780" y="250" width="290" height="70" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="925" y="276" text-anchor="middle" font-size="13" fill="#0f172a">Một màu rõ duy nhất → fallback=True</text>
+  <text x="925" y="300" text-anchor="middle" font-size="13" fill="#b91c1c">Nếu không, RuntimeError: không hạ cấp được</text>
+
+  
+  <line x1="550" y1="200" x2="550" y2="238" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="330" y="240" width="440" height="120" rx="10" fill="#ecfdf5" stroke="#16a34a" stroke-width="2"/>
+  <text x="550" y="266" text-anchor="middle" font-size="15" font-weight="700" fill="#15803d">Cửa 1+2: validate_decision (trong tiến trình con)</text>
+  <text x="350" y="292" font-size="13" fill="#334155">extract_json: regex \{[^{}]*\} lấy đối tượng JSON phẳng đầu tiên</text>
+  <text x="350" y="314" font-size="13" fill="#334155">target = lower().strip(); reason cắt còn 30 ký tự</text>
+  <text x="350" y="336" font-size="13" fill="#334155">target ∉ available (màu thật phát hiện) → đổi thành "none"</text>
+
+  
+  <line x1="550" y1="360" x2="550" y2="398" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="200" y1="200" x2="200" y2="425" stroke="#475569" stroke-width="2"/>
+  <line x1="200" y1="425" x2="328" y2="425" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="925" y1="320" x2="925" y2="425" stroke="#475569" stroke-width="2"/>
+  <line x1="925" y1="425" x2="772" y2="425" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="330" y="400" width="440" height="56" rx="28" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="550" y="433" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Cửa 3: target_color ∈ observations ?</text>
+
+  <line x1="330" y1="428" x2="250" y2="500" stroke="#dc2626" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="260" y="470" font-size="13" fill="#dc2626">Chưa</text>
+  <rect x="60" y="502" width="380" height="70" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="250" y="530" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">RuntimeError: VLM không chọn mục tiêu</text>
+  <text x="250" y="552" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">hợp lệ → finally: base.stop() dừng xe</text>
+
+  <line x1="770" y1="428" x2="850" y2="500" stroke="#16a34a" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="830" y="470" font-size="13" fill="#16a34a">Rồi</text>
+  <rect x="660" y="502" width="410" height="70" rx="8" fill="#ecfdf5" stroke="#16a34a" stroke-width="2"/>
+  <text x="865" y="530" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">--perception-only → in rồi kết thúc</text>
+  <text x="865" y="552" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Nếu không → chờ Nav2 → make_standoff_goal</text>
+  <text x="550" y="604" text-anchor="middle" font-size="13" fill="#475569">Toạ độ luôn lấy từ detection.world_xyz của nhận thức, không con số nào của VLM vào Nav2.</text>
+</svg>

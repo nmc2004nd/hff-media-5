@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500">
+  <title>Quan hệ động học thuận nghịch giữa không gian khớp và không gian tác vụ</title>
+  <desc>Bảy góc khớp qua động học thuận ra pose end effector, và đích end effector qua động học nghịch đổi thành góc khớp.</desc>
+  <defs>
+    <marker id="a-blue" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#2563eb"/></marker>
+    <marker id="a-violet" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#7c3aed"/></marker>
+    <style>
+      .t{font-family:'Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif;fill:#0f172a}.b{font-weight:700}.s{font-size:15px}.m{font-size:18px}.l{font-size:22px}
+    </style>
+  </defs>
+  <rect width="1000" height="500" fill="#f8fafc"/>
+  <text x="500" y="38" text-anchor="middle" class="t b" font-size="25">Không gian khớp và không gian tác vụ: robot cuối cùng vẫn thực thi lệnh khớp</text>
+
+  <rect x="45" y="80" width="330" height="300" rx="24" fill="#dbeafe" stroke="#3b82f6" stroke-width="2.5"/>
+  <text x="210" y="117" text-anchor="middle" class="t b l">Không gian khớp</text>
+  <text x="210" y="147" text-anchor="middle" class="t m">q = [q₁ q₂ q₃ q₄ q₅ q₆ q₇]ᵀ</text>
+  <g stroke="#1d4ed8" stroke-width="9" stroke-linecap="round" fill="none">
+    <path d="M85 320 L120 276 L163 290 L205 235 L252 252 L292 195 L335 218"/>
+  </g>
+  <g fill="#ffffff" stroke="#1d4ed8" stroke-width="3">
+    <circle cx="85" cy="320" r="11"/><circle cx="120" cy="276" r="11"/><circle cx="163" cy="290" r="11"/><circle cx="205" cy="235" r="11"/>
+    <circle cx="252" cy="252" r="11"/><circle cx="292" cy="195" r="11"/><circle cx="335" cy="218" r="11"/>
+  </g>
+  <text x="210" y="353" text-anchor="middle" class="t s" style="font-size: 14.8px;">Cho thẳng 7 góc khớp: dễ chạy, dễ xét giới hạn</text>
+
+  <rect x="625" y="80" width="330" height="300" rx="24" fill="#ede9fe" stroke="#8b5cf6" stroke-width="2.5"/>
+  <text x="790" y="117" text-anchor="middle" class="t b l" style="font-size: 21.78px;">Không gian tác vụ (Descartes)</text>
+  <g transform="translate(705,190)">
+    <line x1="0" y1="80" x2="120" y2="80" stroke="#ef4444" stroke-width="4" marker-end="url(#a-violet)"/>
+    <line x1="0" y1="80" x2="0" y2="-35" stroke="#16a34a" stroke-width="4" marker-end="url(#a-violet)"/>
+    <line x1="0" y1="80" x2="-55" y2="125" stroke="#2563eb" stroke-width="4" marker-end="url(#a-violet)"/>
+    <text x="128" y="86" class="t b s" fill="#ef4444">x</text><text x="8" y="-38" class="t b s" fill="#16a34a">z</text><text x="-70" y="142" class="t b s" fill="#2563eb">y</text>
+    <rect x="76" y="14" width="76" height="38" rx="9" fill="#f59e0b" stroke="#b45309" stroke-width="2"/>
+    <path d="M152 20 L182 8 M152 46 L182 58" stroke="#b45309" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <text x="790" y="326" text-anchor="middle" class="t m">T = [ R  p ; 0ᵀ  1 ]</text>
+  <text x="790" y="353" text-anchor="middle" class="t s" style="font-size: 14.74px;">Mô tả trực quan gripper "tới đâu, quay về đâu"</text>
+
+  <line x1="385" y1="175" x2="615" y2="175" stroke="#2563eb" stroke-width="4" marker-end="url(#a-blue)"/>
+  <text x="500" y="152" text-anchor="middle" class="t b m" fill="#2563eb">Động học thuận FK</text>
+  <text x="500" y="199" text-anchor="middle" class="t s">Biết q, tính duy nhất T = FK(q)</text>
+
+  <line x1="615" y1="285" x2="385" y2="285" stroke="#7c3aed" stroke-width="4" marker-end="url(#a-violet)"/>
+  <text x="500" y="264" text-anchor="middle" class="t b m" fill="#7c3aed">Động học nghịch IK</text>
+  <text x="500" y="310" text-anchor="middle" class="t s">Biết T, tìm q: 0, 1, nhiều nghiệm</text>
+
+  <rect x="115" y="414" width="770" height="55" rx="14" fill="#fff7ed" stroke="#f59e0b" stroke-width="2"/>
+  <text x="500" y="439" text-anchor="middle" class="t b m">Đích tác vụ không dẫn động thẳng động cơ được</text>
+  <text x="500" y="461" text-anchor="middle" class="t s">Phải dùng IK ra qd trước, rồi sinh quỹ đạo khớp liên tục và gửi cho drive khớp.</text>
+</svg>

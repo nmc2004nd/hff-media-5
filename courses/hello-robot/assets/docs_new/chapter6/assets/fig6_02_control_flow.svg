@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" role="img" aria-labelledby="title desc">
+<title id="title">Hình 6-2｜Đích thành chuyển động bánh xe, cánh tay, gripper</title><desc id="desc">Chương 6 sắp thứ tự tác vụ; khung gầm dùng lại Chương 4, động học và quỹ đạo tay dùng lại Chương 5.</desc>
+<rect width="1440" height="960" fill="#F4F7FB"/>
+<defs>
+<marker id="a61758A" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#61758A"/></marker>
+<marker id="a2866B4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#2866B4"/></marker>
+<marker id="a168477" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#168477"/></marker>
+<marker id="aC57926" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#C57926"/></marker>
+<marker id="aD74B4B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#D74B4B"/></marker>
+</defs>
+<text x="40" y="54" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#18334B" text-anchor="start">Hình 6-2｜Đích thành chuyển động bánh xe, cánh tay, gripper</text>
+<text x="40" y="94" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#61758A" text-anchor="start">Chương 6 sắp thứ tự tác vụ; khung gầm dùng lại Chương 4, động học và quỹ đạo tay dùng lại Chương 5.</text>
+<rect x="380" y="135" width="680" height="110" rx="16" fill="white" stroke="#2866B4" stroke-width="2"/>
+<text x="400" y="170" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#2866B4" text-anchor="start">task.py: tác vụ cố định và kiểm tra giai đoạn</text>
+<text x="400" y="205" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">Chuẩn bị → đỗ → tiếp cận → gắp → vận chuyển → đặt → nghiệm thu</text>
+<path d="M720 245 V270 H215 V295" fill="none" stroke="#2866B4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2866B4)"/>
+<path d="M720 270 V295" fill="none" stroke="#2866B4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2866B4)"/>
+<path d="M720 270 H1230 V295" fill="none" stroke="#2866B4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2866B4)"/>
+<rect x="40" y="295" width="350" height="130" rx="16" fill="white" stroke="#2866B4" stroke-width="2"/>
+<text x="60" y="330" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#2866B4" text-anchor="start">Đích khung gầm: x / y / yaw</text>
+<text x="60" y="365" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">Pose chassis_link đo được</text>
+<text x="60" y="395" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">Sai số vị trí → tốc độ khung gầm</text>
+<rect x="40" y="465" width="350" height="150" rx="16" fill="white" stroke="#2866B4" stroke-width="2"/>
+<text x="60" y="500" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#2866B4" text-anchor="start">Bộ điều khiển Chương 4</text>
+<text x="60" y="535" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">Động học bốn bánh lái độc lập</text>
+<text x="60" y="565" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">Góc lái + tốc độ truyền động</text>
+<text x="60" y="595" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">Dừng xong kiểm tra lại</text>
+<path d="M215 425 V465" fill="none" stroke="#2866B4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2866B4)"/>
+<rect x="430" y="295" width="590" height="110" rx="16" fill="white" stroke="#168477" stroke-width="2"/>
+<text x="450" y="330" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#168477" text-anchor="start">Đích cánh tay: pose TCP thế giới cố định</text>
+<text x="450" y="365" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">move_world(): đổi sang arm_base_link trước</text>
+<rect x="430" y="450" width="280" height="165" rx="16" fill="white" stroke="#C57926" stroke-width="2"/>
+<text x="450" y="485" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#C57926" text-anchor="start">relative_joint</text>
+<text x="450" y="520" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start" style="font-size: 19.24px;">IK điểm cuối → dq bảy chiều</text>
+<text x="450" y="550" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start" style="font-size: 19.24px;">Nội suy êm không gian khớp</text>
+<text x="450" y="580" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">Truyền thẳng dq: khỏi IK</text>
+<rect x="740" y="450" width="280" height="165" rx="16" fill="white" stroke="#168477" stroke-width="2"/>
+<text x="760" y="485" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#168477" text-anchor="start">delta_ee</text>
+<text x="760" y="520" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">Tính dp / dr</text>
+<text x="760" y="550" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">Lấy mẫu EE → IK từng điểm</text>
+<text x="760" y="580" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start" style="font-size: 17.82px;">Kiểm trước rồi chạy đoạn ngắn</text>
+<path d="M725 405 V425 H570 V450" fill="none" stroke="#C57926" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#aC57926)"/>
+<path d="M725 425 H880 V450" fill="none" stroke="#168477" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a168477)"/>
+<rect x="1060" y="295" width="340" height="130" rx="16" fill="white" stroke="#2866B4" stroke-width="2"/>
+<text x="1080" y="330" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#2866B4" text-anchor="start">Đích gripper: mở / đóng</text>
+<text x="1080" y="365" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">gripper() điều khiển riêng</text>
+<text x="1080" y="395" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">Không nằm trong dq hay dp / dr</text>
+<rect x="1060" y="465" width="340" height="150" rx="16" fill="white" stroke="#2866B4" stroke-width="2"/>
+<text x="1080" y="500" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#2866B4" text-anchor="start">Đích vị trí khớp chủ động</text>
+<text x="1080" y="535" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">Mở: 0.72 rad</text>
+<text x="1080" y="565" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">Đóng: 0 rad</text>
+<text x="1080" y="595" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">Tiếp xúc và khâu tạo lực kẹp</text>
+<path d="M1230 425 V465" fill="none" stroke="#2866B4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2866B4)"/>
+<path d="M215 615 V670" fill="none" stroke="#2866B4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2866B4)"/>
+<path d="M570 615 V670" fill="none" stroke="#C57926" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#aC57926)"/>
+<path d="M880 615 V670" fill="none" stroke="#168477" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a168477)"/>
+<path d="M1230 615 V670" fill="none" stroke="#2866B4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2866B4)"/>
+<rect x="40" y="670" width="1360" height="110" rx="16" fill="white" stroke="#2866B4" stroke-width="2"/>
+<text x="60" y="705" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#2866B4" text-anchor="start">Isaac Sim: drive khớp, bánh chạm đất, gripper chạm khối</text>
+<text x="60" y="740" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">Nhận đích xong, cơ cấu tiến vật lý; đã gửi lệnh không có nghĩa thực tế đã tới.</text>
+<path d="M720 780 V815" fill="none" stroke="#168477" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a168477)"/>
+<rect x="260" y="815" width="920" height="66" rx="16" fill="#E8F5F0" stroke="#168477" stroke-width="2"/>
+<text x="720" y="856" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#168477" text-anchor="middle">Phản hồi, nghiệm thu: góc khớp / TCP / pose khung gầm / khối nâng và nằm yên</text>
+<text x="40" y="920" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#61758A" text-anchor="start">Trạng thái đo dùng cho điều khiển sau và xét giai đoạn; hai chế độ tay đều gửi đích vị trí khớp, không phải điều khiển mô-men.</text>
+</svg>

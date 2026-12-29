@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="900" viewBox="0 0 1500 900" role="img" aria-labelledby="title desc">
+<title id="title">Hình 12-2 | Ba terminal, ba tầng trách nhiệm, một vòng phản hồi</title><desc id="desc">Khởi động theo A → B → C; mũi tên tóm tắt giao diện giữa các tầng, tên message cụ thể xem mục sau.</desc>
+<rect width="1500" height="900" fill="#F5F8FC"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#69788A"/></marker><marker id="green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#17816E"/></marker><marker id="blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2463B5"/></marker></defs>
+<text x="45" y="58" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="700" fill="#18334B" text-anchor="start">Hình 12-2 | Ba terminal, ba tầng trách nhiệm, một vòng phản hồi</text>
+<text x="45" y="100" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#69788A" text-anchor="start">Khởi động theo A → B → C; mũi tên tóm tắt giao diện giữa các tầng, tên message cụ thể xem mục sau.</text>
+<rect x="300" y="145" width="900" height="135" rx="15" fill="white" stroke="#BC641D" stroke-width="2"/>
+<text x="320" y="182" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#BC641D" text-anchor="start">Terminal C | mission: quyết định bây giờ làm gì</text>
+<text x="320" y="218" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">./run.sh mission</text>
+<text x="320" y="249" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Đọc cấu hình, chọn mục tiêu, chờ kết quả; hệ năng lực sẵn sàng mới khởi động</text>
+<rect x="300" y="370" width="900" height="160" rx="15" fill="white" stroke="#2463B5" stroke-width="2"/>
+<text x="320" y="407" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#2463B5" text-anchor="start">Terminal B | Hệ năng lực ROS: cung cấp skill</text>
+<text x="320" y="443" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">./run.sh system</text>
+<text x="320" y="474" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Nav2: đường đi → tốc độ khung gầm MoveIt2: tư thế đích → quỹ đạo</text>
+<text x="320" y="505" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Nhận thức: RGB-D → ứng viên Bộ điều khiển: quỹ đạo / gripper và khoá liên động</text>
+<rect x="300" y="635" width="900" height="145" rx="15" fill="white" stroke="#17816E" stroke-width="2"/>
+<text x="320" y="672" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#17816E" text-anchor="start">Terminal A | Isaac + bridge: thân thể và giác quan</text>
+<text x="320" y="708" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">./run.sh sim</text>
+<text x="320" y="739" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Isaac chạy vật lý; bridge nhận lệnh, gửi cảm biến và trạng thái thật</text>
+<text x="320" y="770" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Liên lạc qua ROS / DDS, không import môi trường Python của nhau</text>
+<path d="M460 280 V368" fill="none" stroke="#2463B5" stroke-width="3" marker-end="url(#blue)"/>
+<text x="480" y="319" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#2463B5" text-anchor="start">Đích / action / yêu cầu chế độ</text>
+<path d="M960 370 V282" fill="none" stroke="#17816E" stroke-width="3" marker-end="url(#green)"/>
+<text x="980" y="348" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#17816E" text-anchor="start">Ứng viên / trạng thái / kết quả action</text>
+<path d="M460 530 V633" fill="none" stroke="#2463B5" stroke-width="3" marker-end="url(#blue)"/>
+<text x="480" y="568" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#2463B5" text-anchor="start">/cmd_vel, đích khớp, chế độ</text>
+<path d="M960 635 V532" fill="none" stroke="#17816E" stroke-width="3" marker-end="url(#green)"/>
+<text x="980" y="610" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#17816E" text-anchor="start">RGB-D / odom / khớp / TF</text>
+<path d="M300 211 H235 V708 H298" fill="none" stroke="#BC641D" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#arrow)"/>
+<text x="75" y="320" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#BC641D" text-anchor="start">Topic chung</text>
+<text x="65" y="355" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">Trạng thái tác vụ</text>
+<text x="65" y="388" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#18334B" text-anchor="start">để chẩn đoán</text>
+<text x="65" y="447" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#69788A" text-anchor="start">không trực tiếp</text>
+<text x="65" y="478" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#69788A" text-anchor="start">đặt vật</text>
+<text x="65" y="509" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#69788A" text-anchor="start">hay pose khớp</text>
+<text x="45" y="844" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#BC641D" text-anchor="start">Đọc hình: chỉ bật A, B thì không tự chuyển táo; C khởi xướng tác vụ, B cung cấp năng lực, A chạy vật lý và trả phản hồi.</text>
+</svg>

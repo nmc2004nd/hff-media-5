@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315b7d"/></marker>
+    <style>.title{font:700 24px Arial,"Microsoft YaHei",sans-serif;fill:#17324d}.label{font:17px Arial,"Microsoft YaHei",sans-serif;fill:#17324d}.small{font:14px Arial,"Microsoft YaHei",sans-serif;fill:#38546b}.box{fill:#eef7ff;stroke:#4b83ad;stroke-width:2}.back{fill:#eefaf5;stroke:#2a9d8f;stroke-width:2}.warn{fill:#fff4e8;stroke:#d18b47;stroke-width:2}</style>
+  </defs>
+  <rect width="1100" height="520" rx="18" fill="#fbfdff" stroke="#c8d7e3"/>
+  <text x="550" y="40" text-anchor="middle" class="title">LiDAR SLAM bản dạy học: frontend sinh ràng buộc, backend khử độ trôi tích luỹ</text>
+  <rect x="45" y="105" width="180" height="90" rx="14" class="box"/><text x="135" y="140" text-anchor="middle" class="label">Quét hai lidar</text><text x="135" y="170" text-anchor="middle" class="small">Đám mây hợp nhất</text>
+  <rect x="285" y="105" width="180" height="90" rx="14" class="box"/><text x="375" y="140" text-anchor="middle" class="label">Odometry có trôi</text><text x="375" y="170" text-anchor="middle" class="small">Gia số pose kề nhau</text>
+  <rect x="525" y="105" width="180" height="90" rx="14" class="box"/><text x="615" y="140" text-anchor="middle" class="label">Keyframe</text><text x="615" y="170" text-anchor="middle" class="small">Theo quãng đường / góc</text>
+  <rect x="765" y="105" width="280" height="90" rx="14" class="warn"/><text x="905" y="137" text-anchor="middle" class="label">Phát hiện khép vòng</text><text x="905" y="166" text-anchor="middle" class="small">Lọc bằng bộ mô tả + kiểm chứng ICP 2D</text>
+  <line x1="225" y1="150" x2="285" y2="150" stroke="#315b7d" stroke-width="3" marker-end="url(#arrow)"/><line x1="465" y1="150" x2="525" y2="150" stroke="#315b7d" stroke-width="3" marker-end="url(#arrow)"/><line x1="705" y1="150" x2="765" y2="150" stroke="#315b7d" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="235" y="300" width="275" height="110" rx="16" class="back"/><text x="372" y="338" text-anchor="middle" class="label">Tối ưu đồ thị pose SE(2)</text><text x="372" y="370" text-anchor="middle" class="small">Cạnh odometry + cạnh khép vòng</text><text x="372" y="396" text-anchor="middle" class="small">Cố định nút 0, lặp sửa quỹ đạo</text>
+  <rect x="600" y="300" width="275" height="110" rx="16" class="back"/><text x="737" y="338" text-anchor="middle" class="label">Dựng lại bản đồ bằng pose tối ưu</text><text x="737" y="370" text-anchor="middle" class="small">Tích phân lại toàn bộ keyframe</text><text x="737" y="396" text-anchor="middle" class="small">Giảm bóng ma và lệch khép vòng</text>
+  <path d="M905 195 C905 255 500 250 500 300" fill="none" stroke="#315b7d" stroke-width="3" marker-end="url(#arrow)"/><line x1="510" y1="355" x2="600" y2="355" stroke="#315b7d" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="550" y="475" text-anchor="middle" class="small">Chương này dùng odometry trôi nhân tạo để minh hoạ; hệ thật còn cần IMU, khử méo và frontend scan-to-map liên tục</text>
+</svg>

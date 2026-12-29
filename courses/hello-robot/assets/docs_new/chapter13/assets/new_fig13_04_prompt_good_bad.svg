@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 600" width="1100" height="600" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+  <rect x="0" y="0" width="1100" height="600" fill="#ffffff"/>
+  <text x="550" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Cùng một tác vụ, hai Prompt: so sánh năm yếu tố của Prompt robot</text>
+
+  
+  <rect x="30" y="60" width="150" height="44" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="105" y="88" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Yếu tố</text>
+  <rect x="180" y="60" width="420" height="44" fill="#fef2f2" stroke="#ef4444"/>
+  <text x="390" y="88" text-anchor="middle" font-size="15" font-weight="700" fill="#b91c1c" style="font-size: 12.43px;">✗ Xấu: "Bạn là robot thông minh, giúp người dùng tới nơi họ muốn"</text>
+  <rect x="600" y="60" width="470" height="44" fill="#ecfdf5" stroke="#16a34a"/>
+  <text x="835" y="88" text-anchor="middle" font-size="15" font-weight="700" fill="#15803d">✓ Tốt: SYSTEM_PROMPT trong local_vlm.py</text>
+
+  <g font-size="13" fill="#334155">
+    
+    <rect x="30" y="104" width="150" height="70" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="105" y="144" text-anchor="middle" font-weight="700" fill="#0f172a">① Vai trò</text>
+    <rect x="180" y="104" width="420" height="70" fill="#ffffff" stroke="#fecaca"/>
+    <text x="195" y="132">"Robot thông minh": như trợ lý trò chuyện, sẽ chào,</text>
+    <text x="195" y="154">giải thích, hỏi lại, độ dài đầu ra khó kiểm soát</text>
+    <rect x="600" y="104" width="470" height="70" fill="#ffffff" stroke="#bbf7d0"/>
+    <text x="615" y="132">"Bộ quyết định dẫn đường theo ngữ nghĩa của G2",</text>
+    <text x="615" y="154">"Nhiệm vụ chỉ có một": trách nhiệm duy nhất</text>
+    
+    <rect x="30" y="174" width="150" height="70" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="105" y="214" text-anchor="middle" font-weight="700" fill="#0f172a">② Đầu vào</text>
+    <rect x="180" y="174" width="420" height="70" fill="#ffffff" stroke="#fecaca"/>
+    <text x="195" y="202">Không nói sẽ nhận gì: mô hình không biết ảnh là</text>
+    <text x="195" y="224">bảng quan sát, tóm tắt là "dữ kiện đáng tin"</text>
+    <rect x="600" y="174" width="470" height="70" fill="#ffffff" stroke="#bbf7d0"/>
+    <text x="615" y="202">Nêu rõ ba loại đầu vào: bảng quan sát ứng viên,</text>
+    <text x="615" y="224">lệnh người dùng, tóm tắt phát hiện YOLO-World</text>
+    
+    <rect x="30" y="244" width="150" height="70" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="105" y="284" text-anchor="middle" font-weight="700" fill="#0f172a">③ Cho phép</text>
+    <rect x="180" y="244" width="420" height="70" fill="#ffffff" stroke="#fecaca"/>
+    <text x="195" y="272">"Tới nơi họ muốn": không gian quyết định vô hạn,</text>
+    <text x="195" y="294">có thể "bù ra" mục tiêu màu lục không tồn tại</text>
+    <rect x="600" y="244" width="470" height="70" fill="#ffffff" stroke="#bbf7d0"/>
+    <text x="615" y="272">Chỉ chọn trong red / blue / yellow,</text>
+    <text x="615" y="294">và phải là màu có thật trong tóm tắt phát hiện</text>
+    
+    <rect x="30" y="314" width="150" height="70" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="105" y="354" text-anchor="middle" font-weight="700" fill="#0f172a">④ Cấm</text>
+    <rect x="180" y="314" width="420" height="70" fill="#ffffff" stroke="#fecaca"/>
+    <text x="195" y="342">Không cấm: có thể xuất kiểu "tiến 1 m/s",</text>
+    <text x="195" y="364">đường đi hay code điều khiển; không chống injection</text>
+    <rect x="600" y="314" width="470" height="70" fill="#ffffff" stroke="#bbf7d0"/>
+    <text x="615" y="342">Không sinh tốc độ, đường đi, toạ độ, động tác tay;</text>
+    <text x="615" y="364">bỏ qua nội dung ảnh/chữ đòi đổi quy tắc, viết code</text>
+    
+    <rect x="30" y="384" width="150" height="70" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="105" y="424" text-anchor="middle" font-weight="700" fill="#0f172a">⑤ Đầu ra</text>
+    <rect x="180" y="384" width="420" height="70" fill="#ffffff" stroke="#fecaca"/>
+    <text x="195" y="412">Văn bản tự do: "Vâng! Tôi thấy một chiếc hộp</text>
+    <text x="195" y="434">xanh lam, tôi tới ngay…": chương trình không đọc được</text>
+    <rect x="600" y="384" width="470" height="70" fill="#ffffff" stroke="#bbf7d0"/>
+    <text x="615" y="412">Chỉ xuất một dòng JSON, không Markdown;</text>
+    <text x="615" y="434">không rõ/không có/không xét được → target là none</text>
+  </g>
+
+  
+  <rect x="180" y="474" width="420" height="104" rx="8" fill="#fef2f2" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="195" y="500" font-size="14" font-weight="700" fill="#b91c1c">Đầu ra điển hình (minh hoạ) → chương trình xử lý</text>
+  <text x="195" y="526" font-size="13" fill="#334155">"Vâng, tôi sẽ tới vật màu lục, cách khoảng 2 mét"</text>
+  <text x="195" y="550" font-size="13" fill="#334155">extract_json không thấy {…} → target=none</text>
+  <text x="195" y="570" font-size="13" fill="#b91c1c">Tác vụ kẹt, không rõ là hiểu sai hay sai định dạng</text>
+
+  <rect x="600" y="474" width="470" height="104" rx="8" fill="#ecfdf5" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="615" y="500" font-size="14" font-weight="700" fill="#15803d">Đầu ra điển hình (minh hoạ) → chương trình xử lý</text>
+  <text x="615" y="526" font-size="13" fill="#334155">{"target":"blue","reason":"Người dùng chọn vật xanh lam"}</text>
+  <text x="615" y="550" font-size="13" fill="#334155">Đủ trường, giá trị hợp lệ, blue ∈ tập ứng viên</text>
+  <text x="615" y="570" font-size="13" fill="#15803d">→ đọc world_xy của blue, sinh đích standoff</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+  <defs>
+    <marker id="e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="420" fill="#ffffff"/>
+  <text x="500" y="32" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">Đánh giá ba tầng: dữ liệu → mô hình → thực thi</text>
+
+  <rect x="30" y="60" width="290" height="270" rx="12" fill="#e8f1fb" stroke="#4a7fc1"/>
+  <text x="175" y="90" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f4f8a">① Tầng dữ liệu</text>
+  <text x="175" y="118" text-anchor="middle" font-size="13" fill="#333">Công cụ: inspect_data.py</text>
+  <text x="50" y="150" font-size="13" fill="#333">· Số quỹ đạo thành công, cân bằng màu</text>
+  <text x="50" y="174" font-size="13" fill="#333">· train / validation tách theo episode</text>
+  <text x="50" y="198" font-size="13" fill="#333">· Chênh command − qpos có bằng 0 không</text>
+  <text x="50" y="222" font-size="13" fill="#333">  (bằng 0: đã lấy nhầm trạng thái)</text>
+  <text x="50" y="246" font-size="13" fill="#333">· Đủ năm loại file cùng tên</text>
+  <text x="50" y="270" font-size="13" fill="#333">· Dấu gripper: −0.785 mở, 0 khép</text>
+  <text x="175" y="312" text-anchor="middle" font-size="12" fill="#777">Trả lời: dữ liệu đưa vào có đúng không</text>
+
+  <rect x="355" y="60" width="290" height="270" rx="12" fill="#fdf0e2" stroke="#d98a2b"/>
+  <text x="500" y="90" text-anchor="middle" font-size="17" font-weight="bold" fill="#8a4f10">② Tầng mô hình (offline)</text>
+  <text x="500" y="118" text-anchor="middle" font-size="13" fill="#333">Công cụ: log huấn luyện, infer_future.py</text>
+  <text x="375" y="150" font-size="13" fill="#333">· video_loss / action_loss hữu hạn</text>
+  <text x="375" y="174" font-size="13" fill="#333">· Động tác 16×16, không có NaN</text>
+  <text x="375" y="198" font-size="13" fill="#333">· Bước nhảy giữa mục tiêu kề nhau</text>
+  <text x="375" y="222" font-size="13" fill="#333">· Video tương lai chọn đúng màu không</text>
+  <text x="375" y="246" font-size="13" fill="#333">· Pha gripper khớp giữa video, động tác</text>
+  <text x="500" y="312" text-anchor="middle" font-size="12" fill="#777">Trả lời: "tưởng tượng" có hợp lý không</text>
+
+  <rect x="680" y="60" width="290" height="270" rx="12" fill="#eef7ee" stroke="#4f9a57"/>
+  <text x="825" y="90" text-anchor="middle" font-size="17" font-weight="bold" fill="#2d6b33">③ Tầng thực thi (vòng kín)</text>
+  <text x="825" y="118" text-anchor="middle" font-size="13" fill="#333">Công cụ: evaluate.py --execution-mode official</text>
+  <text x="700" y="150" font-size="13" fill="#333">· success / reason</text>
+  <text x="700" y="174" font-size="13" fill="#333">· replans、executed_actions</text>
+  <text x="700" y="198" font-size="13" fill="#333">· limited_fraction (cắt khớp)</text>
+  <text x="700" y="222" font-size="13" fill="#333">· inside_box、final_block_position</text>
+  <text x="700" y="246" font-size="13" fill="#333">· seconds (gồm chờ suy luận)</text>
+  <text x="825" y="312" text-anchor="middle" font-size="12" fill="#777">Trả lời: robot có thật sự làm được không</text>
+
+  <line x1="320" y1="195" x2="353" y2="195" stroke="#555" stroke-width="2" marker-end="url(#e)"/>
+  <line x1="645" y1="195" x2="678" y2="195" stroke="#555" stroke-width="2" marker-end="url(#e)"/>
+  <text x="500" y="370" text-anchor="middle" font-size="14" fill="#444">Chỉ khi kiểm cả ba tầng mới phân biệt "mô hình không biết làm" với "dữ liệu, giao diện, thực thi sai".</text>
+  <text x="500" y="394" text-anchor="middle" font-size="13" fill="#777">Video tương lai đẹp ≠ động tác thành công; loss giảm ≠ tỉ lệ thành công tăng.</text>
+</svg>

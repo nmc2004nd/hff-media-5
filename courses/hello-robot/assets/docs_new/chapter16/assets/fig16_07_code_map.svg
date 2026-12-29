@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1070" viewBox="0 0 1600 1070" role="img" aria-labelledby="title desc">
+<title id="title">Hình 16-7 | Thuật toán ứng với code: từ demo tới thực thi, một chuỗi để đọc dự án</title><desc id="desc">Chú giải: nét liền là luồng dữ liệu chính; mã nguồn, trọng số tiền huấn luyện và phần huấn luyện thêm để riêng.</desc>
+<rect width="1600" height="1070" fill="#F5F8FC"/>
+<text x="50.0" y="61.7" font-family="Noto Sans CJK SC, sans-serif" font-size="36" font-weight="700" fill="#18334B">Hình 16-7 | Thuật toán ứng với code: từ demo tới thực thi, một chuỗi để đọc dự án</text>
+<text x="50.0" y="108.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#54697D">Chú giải: nét liền là luồng dữ liệu chính; mã nguồn, trọng số tiền huấn luyện và phần huấn luyện thêm để riêng.</text>
+<rect x="50" y="170" width="450" height="150" rx="16" fill="#FFFFFF" stroke="#2463B5" stroke-width="2"/>
+<text x="70.0" y="208.2" font-family="Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#2463B5">① Giao diện và công thức chung</text>
+<text x="70.0" y="249.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">settings.py + configs/</text>
+<text x="70.0" y="283.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Chiều trạng thái / động tác, fps, LoRA</text>
+<rect x="575" y="170" width="450" height="150" rx="16" fill="#FFFFFF" stroke="#2463B5" stroke-width="2"/>
+<text x="595.0" y="208.2" font-family="Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#2463B5">② Demo và chuyển dữ liệu</text>
+<text x="595.0" y="249.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">collect_data.py → prepare_data.py</text>
+<text x="595.0" y="283.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">data_utils.py: căn ảnh với thời gian</text>
+<rect x="1100" y="170" width="450" height="150" rx="16" fill="#FFFFFF" stroke="#2463B5" stroke-width="2"/>
+<text x="1120.0" y="208.2" font-family="Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#2463B5">③ Thích ứng dữ liệu G2</text>
+<text x="1120.0" y="249.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">g2_dataset_adapter.py</text>
+<text x="1120.0" y="283.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Đọc riêng trạng thái đo và lệnh</text>
+<rect x="1100" y="435" width="450" height="150" rx="16" fill="#FFFFFF" stroke="#BC641D" stroke-width="2"/>
+<text x="1120.0" y="473.2" font-family="Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#BC641D">④ Mất mát liên hợp, cập nhật</text>
+<text x="1120.0" y="514.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">train_stage3.py + lora.py</text>
+<text x="1120.0" y="548.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">LoRA Stage 3 → lưu adapter</text>
+<rect x="575" y="435" width="450" height="150" rx="16" fill="#FFFFFF" stroke="#7452AE" stroke-width="2"/>
+<text x="595.0" y="473.2" font-family="Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#7452AE">⑤ Khôi phục và suy luận</text>
+<text x="595.0" y="514.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">motus_runtime.py</text>
+<text x="595.0" y="548.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Nền Stage 2 + adapter → policy</text>
+<rect x="50" y="435" width="450" height="150" rx="16" fill="#FFFFFF" stroke="#087F8C" stroke-width="2"/>
+<text x="70.0" y="473.2" font-family="Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#087F8C">⑥ Trình bày hoặc thực thi</text>
+<text x="70.0" y="514.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">infer_future.py: xem tương lai</text>
+<text x="70.0" y="548.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">serve_policy.py: dịch vụ động tác</text>
+<polyline points="500,245 575,245" fill="none" stroke="#54697D" stroke-width="3"/>
+<polygon points="575.0,245.0 563.5,251.0 563.5,239.0" fill="#54697D"/>
+<polyline points="1025,245 1100,245" fill="none" stroke="#54697D" stroke-width="3"/>
+<polygon points="1100.0,245.0 1088.5,251.0 1088.5,239.0" fill="#54697D"/>
+<polyline points="1325,320 1325,435" fill="none" stroke="#54697D" stroke-width="3"/>
+<polygon points="1325.0,435.0 1319.0,423.5 1331.0,423.5" fill="#54697D"/>
+<polyline points="1100,510 1025,510" fill="none" stroke="#54697D" stroke-width="3"/>
+<polygon points="1025.0,510.0 1036.5,504.0 1036.5,516.0" fill="#54697D"/>
+<polyline points="575,510 500,510" fill="none" stroke="#54697D" stroke-width="3"/>
+<polygon points="500.0,510.0 511.5,504.0 511.5,516.0" fill="#54697D"/>
+<rect x="50" y="670" width="1500" height="125" rx="16" fill="#FFFFFF" stroke="#087F8C" stroke-width="2"/>
+<text x="70.0" y="709.1" font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#087F8C">Nhánh trực tuyến: policy_rpc.py → evaluate.py → control.py → mô phỏng G2</text>
+<text x="70.0" y="749.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Truyền quan sát, động tác → kiểm hình dạng 16 × 16 → official chạy đủ chunk → ghi kết quả</text>
+<polyline points="275,585 275,670" fill="none" stroke="#087F8C" stroke-width="3"/>
+<polygon points="275.0,670.0 269.0,658.5 281.0,658.5" fill="#087F8C"/>
+<rect x="50" y="845" width="450" height="115" rx="16" fill="#FFFFFF" stroke="#7452AE" stroke-width="2"/>
+<text x="70.0" y="884.1" font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#7452AE">Motus/</text>
+<text x="70.0" y="924.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Mã nguồn và công cụ</text>
+<rect x="575" y="845" width="450" height="115" rx="16" fill="#FFFFFF" stroke="#2463B5" stroke-width="2"/>
+<text x="595.0" y="884.1" font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#2463B5">weights/Motus/</text>
+<text x="595.0" y="924.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Tham số Stage 2</text>
+<rect x="1100" y="845" width="450" height="115" rx="16" fill="#FFFFFF" stroke="#BC641D" stroke-width="2"/>
+<text x="1120.0" y="884.1" font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#BC641D">checkpoints/</text>
+<text x="1120.0" y="924.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">G2 LoRA + giao diện</text>
+<rect x="50" y="980" width="1500" height="62" rx="16" fill="#E8EFF7" stroke="#E8EFF7" stroke-width="2"/>
+<text x="72.0" y="1018.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Chương chỉ huấn luyện Stage 3; học động tác tiềm ẩn, Stage 1 và Stage 2 được dùng lại qua mô hình nền.</text>
+</svg>

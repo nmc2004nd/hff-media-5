@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="800" viewBox="0 0 1300 800" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5B6B7C"/>
+    </marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#C0392B"/>
+    </marker>
+  </defs>
+  <rect width="1300" height="800" fill="#FFFFFF"/>
+  <text x="650" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#1F2D3D">Luồng dữ liệu một lượt gắp đặt: mỗi bước giao dữ liệu gì cho bước kế</text>
+  <text x="650" y="62" text-anchor="middle" font-size="14" fill="#5B6B7C">Xanh dương = nhận thức, xanh lá = hình học và gắp, cam = lập kế hoạch và điều khiển; nét đứt đỏ = lối ra từ chối/dừng</text>
+
+  
+  <g font-size="13" fill="#1F2D3D">
+    <rect x="30" y="90" width="285" height="170" rx="10" fill="#EAF2FB" stroke="#2E6DB4" stroke-width="2"/>
+    <text x="45" y="116" font-size="15" font-weight="700" fill="#2E6DB4">① Quan sát rgbd.npz</text>
+    <text x="45" y="141">rgb：480×640×3 uint8</text>
+    <text x="45" y="162">depth: 480×640 float32, độ sâu trục quang m</text>
+    <text x="45" y="183">K：3×3；T_world_camera：4×4</text>
+    <text x="45" y="204">frame_id、sim_time</text>
+    <text x="45" y="225">table_z、workspace、place_xy</text>
+    <text x="45" y="246" fill="#5B6B7C">camera.capture() + demo_grasp.observe</text>
+
+    <rect x="345" y="90" width="285" height="170" rx="10" fill="#EAF2FB" stroke="#2E6DB4" stroke-width="2"/>
+    <text x="360" y="116" font-size="15" font-weight="700" fill="#2E6DB4">② Nhánh scene</text>
+    <text x="360" y="141">unproject(stride=2) → clean_cloud</text>
+    <text x="360" y="162">(voxel 3 mm + MAD bỏ điểm bay)</text>
+    <text x="360" y="183" style="font-size: 12.69px;">Cắt: workspace và z∈[cao bàn−4.5cm, +40cm]</text>
+    <text x="360" y="204">scene: N×3 toạ độ thế giới</text>
+    <text x="360" y="225">fit_table → plane = [nx,ny,nz,d]</text>
+    <text x="360" y="246" fill="#5B6B7C">worker.VisionPipeline.run</text>
+
+    <rect x="660" y="90" width="285" height="170" rx="10" fill="#EAF2FB" stroke="#2E6DB4" stroke-width="2"/>
+    <text x="675" y="116" font-size="15" font-weight="700" fill="#2E6DB4">③ Phát hiện + phân đoạn</text>
+    <text x="675" y="141">YOLO：conf≥0.18，NMS IoU 0.45</text>
+    <text x="675" y="162" style="font-size: 12.82px;">SAM2: prompt khung, lấy mask điểm cao nhất</text>
+    <text x="675" y="183" style="font-size: 12.44px;">Lọc: điểm≥0.60, gần khung, vùng liên thông lớn</text>
+    <text x="675" y="204">Diện tích 60 px đến 25% ảnh, bỏ trùng</text>
+    <text x="675" y="225">detections：box/mask/label/conf/sam_score</text>
+    <text x="675" y="246" fill="#5B6B7C">perception.DetectorSegmenter</text>
+
+    <rect x="975" y="90" width="295" height="170" rx="10" fill="#E9F7EF" stroke="#239B56" stroke-width="2"/>
+    <text x="990" y="116" font-size="15" font-weight="700" fill="#1E8449">④ Nhánh mục tiêu object_i</text>
+    <text x="990" y="141">Co mask 3×3 → unproject(mask)</text>
+    <text x="990" y="162">clean_cloud → cao hơn bàn 7 mm</text>
+    <text x="990" y="183">Không ở vùng nhận (xét điểm trung vị)</text>
+    <text x="990" y="204">Điểm hợp lệ ≥ 40 → object_i: M×3</text>
+    <text x="990" y="225">estimate_pose → ObjectPose</text>
+    <text x="990" y="246" fill="#5B6B7C">center/rotation/extents/yaw_observable</text>
+  </g>
+
+  
+  <g font-size="13" fill="#1F2D3D">
+    <rect x="975" y="320" width="295" height="160" rx="10" fill="#E9F7EF" stroke="#239B56" stroke-width="2"/>
+    <text x="990" y="346" font-size="15" font-weight="700" fill="#1E8449">⑤ Danh sách Grasp thô</text>
+    <text x="990" y="371">geometry: 12 yaw × 2 độ cao ≤ 24/vật</text>
+    <text x="990" y="392">graspgenx: lấy mẫu 256, giữ 64/vật</text>
+    <text x="990" y="413">Grasp.T：4×4（world ← G，TCP）</text>
+    <text x="990" y="434">width、score、object_id、source</text>
+    <text x="990" y="462" fill="#5B6B7C">grasp_planner / graspgenx_backend</text>
+
+    <rect x="660" y="320" width="285" height="160" rx="10" fill="#E9F7EF" stroke="#239B56" stroke-width="2"/>
+    <text x="675" y="346" font-size="15" font-weight="700" fill="#1E8449">⑥ Lọc thống nhất filter_grasps</text>
+    <text x="675" y="371" style="font-size: 12.01px;">T ∈ SE(3); 1.4 cm ≤ width ≤ mở tối đa−2 phần dư</text>
+    <text x="675" y="392">Góc nghiêng gắp ≤ 25°</text>
+    <text x="675" y="413">13 pose dọc đường tiếp cận không va chạm</text>
+    <text x="675" y="434">Xoay vòng theo thực thể, tối đa 24</text>
+    <text x="675" y="462" fill="#5B6B7C">→ result.npz、perception.json</text>
+
+    <rect x="345" y="320" width="285" height="160" rx="10" fill="#FDF3E7" stroke="#D68910" stroke-width="2"/>
+    <text x="360" y="346" font-size="15" font-weight="700" fill="#B9770E">⑦ Lập kế hoạch PickController.plan</text>
+    <text x="360" y="371">Thế giới → gốc: T_base_world · T</text>
+    <text x="360" y="392">IK pose đủ (nhiều giá trị đầu, kiểm FK)</text>
+    <text x="360" y="413">PickPlan：approach / descend / lift /</text>
+    <text x="360" y="434">transfer / place / retreat / home</text>
+    <text x="360" y="462" fill="#5B6B7C" style="font-size: 11.47px;">Mỗi đoạn là waypoint khớp 7 chiều → planning.json</text>
+
+    <rect x="30" y="320" width="285" height="160" rx="10" fill="#FDF3E7" stroke="#D68910" stroke-width="2"/>
+    <text x="45" y="346" font-size="15" font-weight="700" fill="#B9770E">⑧ Thực thi execute / move</text>
+    <text x="45" y="371">Nội suy smoothstep → command_positions</text>
+    <text x="45" y="392" style="font-size: 10.87px;">Đọc phản hồi mỗi bước: sai số bám &gt; 0.4 rad thì dừng</text>
+    <text x="45" y="413">Cuối đoạn: khớp hội tụ, lệch TCP ≤ 15 mm</text>
+    <text x="45" y="434" style="font-size: 11.84px;">Kiểm tra lại ở tiền gắp: cùng lớp, trung vị &lt; 1.5 cm</text>
+    <text x="45" y="462" fill="#5B6B7C">Gripper grip(OPEN / CLOSED)</text>
+  </g>
+
+  
+  <g font-size="13" fill="#1F2D3D">
+    <rect x="30" y="560" width="400" height="150" rx="10" fill="#F6F8FA" stroke="#5B6B7C" stroke-width="2"/>
+    <text x="45" y="586" font-size="15" font-weight="700" fill="#1F2D3D" style="font-size: 14.49px;">⑨ Nghiệm thu (dùng ground truth, quyết định tiếp tục)</text>
+    <text x="45" y="611">Nâng: đúng 1 vật lên cao &gt; 4.5 cm</text>
+    <text x="45" y="632">Sau vận chuyển: vẫn còn vật đang được nâng</text>
+    <text x="45" y="653">Đặt: rơi vào vùng nhận, độ cao hợp lý, |v| &lt; 0.03 m/s</text>
+    <text x="45" y="674">records ← {lifted, placed, gripper_angle, status}</text>
+    <text x="45" y="697" fill="#5B6B7C">scene.evaluate_lift / scene.placed</text>
+
+    <rect x="470" y="560" width="380" height="150" rx="10" fill="#F6F8FA" stroke="#5B6B7C" stroke-width="2"/>
+    <text x="485" y="586" font-size="15" font-weight="700" fill="#1F2D3D">⑩ Lượt kế hoặc kết thúc</text>
+    <text x="485" y="611">Về home → chụp lại → quay về ①</text>
+    <text x="485" y="632">Vật đã đặt bị quy tắc vùng nhận lọc bỏ</text>
+    <text x="485" y="653">Số lượt: --max-picks N hoặc --pick-all</text>
+    <text x="485" y="674">summary.json：records + exit_status</text>
+    <text x="485" y="697" fill="#5B6B7C">0 bình thường / 1 ngoại lệ / 2 thất bại / 3 không có ứng viên</text>
+
+    <rect x="890" y="560" width="380" height="150" rx="10" fill="#FDEDEC" stroke="#C0392B" stroke-width="2"/>
+    <text x="905" y="586" font-size="15" font-weight="700" fill="#C0392B">Lối ra từ chối / dừng (không gắp mù)</text>
+    <text x="905" y="611">④ Quá ít điểm, chiều cao lạ → rejected</text>
+    <text x="905" y="632">⑥ Không ứng viên → status=3, no_grasp</text>
+    <text x="905" y="653">⑦ Mọi ứng viên lập hỏng → status=3</text>
+    <text x="905" y="674">⑧⑨ Bám/kiểm lại/nâng/đặt hỏng → status=2</text>
+    <text x="905" y="697">Ngoại lệ bất kỳ → status=1</text>
+  </g>
+
+  
+  <line x1="315" y1="175" x2="343" y2="175" stroke="#5B6B7C" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M 172 90 C 172 70, 802 70, 802 88" fill="none" stroke="#5B6B7C" stroke-width="2" marker-end="url(#a)"/>
+  <text x="487" y="82" text-anchor="middle" font-size="12" fill="#5B6B7C">rgb (cùng frame)</text>
+  <line x1="945" y1="175" x2="973" y2="175" stroke="#5B6B7C" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M 487 260 C 487 290, 1060 280, 1060 262" fill="none" stroke="#5B6B7C" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+  <text x="760" y="292" text-anchor="middle" font-size="12" fill="#5B6B7C">plane (tách mặt bàn), scene (kiểm tra va chạm)</text>
+  
+  <line x1="1122" y1="260" x2="1122" y2="318" stroke="#5B6B7C" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="975" y1="400" x2="947" y2="400" stroke="#5B6B7C" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="660" y1="400" x2="632" y2="400" stroke="#5B6B7C" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="345" y1="400" x2="317" y2="400" stroke="#5B6B7C" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="172" y1="480" x2="172" y2="558" stroke="#5B6B7C" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="430" y1="635" x2="468" y2="635" stroke="#5B6B7C" stroke-width="2" marker-end="url(#a)"/>
+  
+  <path d="M 660 710 C 660 780, 10 780, 10 400 C 10 300, 15 200, 28 175" fill="none" stroke="#2E6DB4" stroke-width="2" marker-end="url(#a)"/>
+  <text x="330" y="772" text-anchor="middle" font-size="13" fill="#2E6DB4">Vòng kín từng lượt: gắp đặt một món → về vị trí → nhận thức lại</text>
+  
+  <line x1="800" y1="480" x2="905" y2="558" stroke="#C0392B" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#r)"/>
+  <line x1="487" y1="480" x2="895" y2="566" stroke="#C0392B" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#r)"/>
+</svg>

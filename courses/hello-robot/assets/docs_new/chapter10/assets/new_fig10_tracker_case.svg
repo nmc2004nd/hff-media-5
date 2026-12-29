@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+  <defs>
+    <marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c0504d"/>
+    </marker>
+    <marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4a7fbf"/>
+    </marker>
+    <marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+  </defs>
+  <rect width="900" height="400" fill="#ffffff"/>
+  <text x="450" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#222">Tính tay bám theo điểm nhìn trước: robot lệch đường thẳng 0.2 m</text>
+
+  
+  <line x1="100" y1="260" x2="640" y2="260" stroke="#4c9a5f" stroke-width="3"/>
+  <text x="645" y="264" font-size="12" fill="#1f4d2b">Đường tham chiếu y = 0 (mỗi 0.1 m một điểm)</text>
+  <g fill="#4c9a5f">
+    <circle cx="100" cy="260" r="3"/><circle cx="130" cy="260" r="3"/><circle cx="160" cy="260" r="3"/>
+    <circle cx="190" cy="260" r="3"/><circle cx="220" cy="260" r="3"/><circle cx="250" cy="260" r="3"/>
+    <circle cx="280" cy="260" r="3"/><circle cx="310" cy="260" r="3"/><circle cx="340" cy="260" r="3"/>
+    <circle cx="370" cy="260" r="3"/><circle cx="400" cy="260" r="3"/><circle cx="430" cy="260" r="3"/>
+  </g>
+  
+  <rect x="82" y="182" width="36" height="36" rx="5" fill="#e8f1fb" stroke="#4a7fbf" stroke-width="2"/>
+  <line x1="100" y1="200" x2="140" y2="200" stroke="#333" stroke-width="2" marker-end="url(#a3)"/>
+  <text x="70" y="172" font-size="12" fill="#1f3b5c">Robot (0, 0.2, ψ=0)</text>
+  
+  <text x="88" y="285" font-size="11" fill="#555">Điểm gần nhất (0,0)</text>
+  
+  <circle cx="310" cy="260" r="7" fill="none" stroke="#c0504d" stroke-width="2.5"/>
+  <text x="286" y="290" font-size="12" fill="#7a1f1d">Điểm nhìn trước (0.7, 0)</text>
+  <text x="200" y="305" font-size="11" fill="#7a1f1d">Cộng dồn dọc đường 0.7 m ≥ lookahead 0.70</text>
+  
+  <line x1="100" y1="200" x2="304" y2="258" stroke="#c0504d" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a1)"/>
+  <text x="170" y="214" font-size="12" fill="#7a1f1d">Sai số (0.7, −0.2)</text>
+  
+  <line x1="100" y1="200" x2="238" y2="240" stroke="#4a7fbf" stroke-width="3" marker-end="url(#a2)"/>
+  <text x="150" y="250" font-size="12" fill="#1f3b5c">Lệnh (0.462, −0.132)</text>
+
+  
+  <rect x="560" y="60" width="320" height="170" rx="8" fill="#f6f8fb" stroke="#c9d3e0"/>
+  <text x="575" y="84" font-size="13" fill="#333">① ψ=0, sai số hệ thân = sai số thế giới</text>
+  <text x="575" y="106" font-size="13" fill="#333">② kp=1.0 → (vx,vy) = (0.70, −0.20)</text>
+  <text x="575" y="128" font-size="13" fill="#333">③ |v| = 0.728 &gt; giới hạn 0.48</text>
+  <text x="575" y="150" font-size="13" fill="#333">④ Hệ số co 0.48/0.728 = 0.659</text>
+  <text x="575" y="172" font-size="13" fill="#333">⑤ (vx,vy) = (0.462, −0.132) m/s</text>
+  <text x="575" y="194" font-size="13" fill="#333">⑥ Tiếp tuyến đích ψ=0 → ωz = 0</text>
+  <text x="575" y="216" font-size="12" fill="#666">Hướng không đổi, chỉ độ lớn bị giới hạn còn 0.48 m/s</text>
+
+  <text x="100" y="350" font-size="13" fill="#333" style="font-size: 11px;">Điểm chính: khung gầm đa hướng xuất đồng thời vx và vy, không cần xoay rồi mới tiến; co đồng loạt tốc độ tổng hợp giữ nguyên hướng "chỉ tới điểm nhìn trước".</text>
+  <text x="100" y="372" font-size="13" fill="#333">Nếu đang lách, bộ dẫn đường giới hạn thêm tốc độ tổng hợp còn detour_speed_limit = 0.34 m/s.</text>
+</svg>

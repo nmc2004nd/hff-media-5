@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="990" viewBox="0 0 1600 990" role="img" aria-labelledby="title desc">
+<title id="title">Hình 16-6 | Vòng kín official: thực thi đủ action chunk rồi quan sát lại</title><desc id="desc">Dịch vụ mô hình và Isaac Sim chạy khác tiến trình; video để mô hình hoá liên hợp, kết quả thực thi thật mới dùng để đánh giá.</desc>
+<rect width="1600" height="990" fill="#F5F8FC"/>
+<text x="50.0" y="61.7" font-family="Noto Sans CJK SC, sans-serif" font-size="36" font-weight="700" fill="#18334B">Hình 16-6 | Vòng kín official: thực thi đủ action chunk rồi quan sát lại</text>
+<text x="50.0" y="108.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#54697D">Dịch vụ mô hình và Isaac Sim chạy khác tiến trình; video để mô hình hoá liên hợp, kết quả thực thi thật mới dùng để đánh giá.</text>
+<rect x="50" y="150" width="660" height="605" rx="16" fill="#EBF2FC" stroke="#B5CEE9" stroke-width="2"/>
+<text x="80.0" y="199.8" font-family="Noto Sans CJK SC, sans-serif" font-size="27" font-weight="700" fill="#2463B5">Tiến trình Isaac Sim</text>
+<rect x="890" y="150" width="660" height="605" rx="16" fill="#F0EBF8" stroke="#CBB9E5" stroke-width="2"/>
+<text x="920.0" y="199.8" font-family="Noto Sans CJK SC, sans-serif" font-size="27" font-weight="700" fill="#7452AE">Dịch vụ suy luận Motus</text>
+<rect x="90" y="240" width="580" height="125" rx="16" fill="#FFFFFF" stroke="#2463B5" stroke-width="2"/>
+<text x="110.0" y="279.1" font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#2463B5">① Thu quan sát hiện tại</text>
+<text x="110.0" y="319.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Ba camera + trạng thái 16 chiều + lệnh</text>
+<rect x="930" y="240" width="580" height="125" rx="16" fill="#FFFFFF" stroke="#7452AE" stroke-width="2"/>
+<text x="950.0" y="279.1" font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#7452AE">② Cùng một lần suy luận liên hợp</text>
+<text x="950.0" y="319.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Sinh video tương lai + chunk 16 × 16</text>
+<polyline points="670,295 930,295" fill="none" stroke="#2463B5" stroke-width="3"/>
+<polygon points="930.0,295.0 918.5,301.0 918.5,289.0" fill="#2463B5"/>
+<text x="757.3" y="271.5" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#18334B">TCP gửi</text>
+<rect x="930" y="475" width="580" height="160" rx="16" fill="#FFFFFF" stroke="#7452AE" stroke-width="2"/>
+<text x="950.0" y="514.1" font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#7452AE">③ Trả mảng động tác</text>
+<text x="950.0" y="554.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Dịch vụ vẫn tính, giải mã video</text>
+<text x="950.0" y="588.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">nhưng phản hồi không có video</text>
+<polyline points="1220,365 1220,475" fill="none" stroke="#7452AE" stroke-width="3"/>
+<polygon points="1220.0,475.0 1214.0,463.5 1226.0,463.5" fill="#7452AE"/>
+<rect x="90" y="475" width="580" height="160" rx="16" fill="#FFFFFF" stroke="#BC641D" stroke-width="2"/>
+<text x="110.0" y="514.1" font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#BC641D">④ Thực thi đủ 16 mục tiêu</text>
+<text x="110.0" y="554.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Cắt theo phạm vi khớp → nội suy trơn</text>
+<text x="110.0" y="588.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Mỗi mục tiêu 0.1 giây; không dừng giữa chunk</text>
+<polyline points="930,530 670,530" fill="none" stroke="#BC641D" stroke-width="3"/>
+<polygon points="670.0,530.0 681.5,524.0 681.5,536.0" fill="#BC641D"/>
+<text x="757.3" y="506.5" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#18334B">TCP trả</text>
+<rect x="250" y="800" width="1100" height="105" rx="16" fill="#FFFFFF" stroke="#087F8C" stroke-width="2"/>
+<text x="270.0" y="839.1" font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#087F8C">⑤ Hết action chunk mới kiểm tra thành công</text>
+<text x="270.0" y="879.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Thành công thì kết thúc; chưa thành công và chưa hết số vòng thì quan sát, dự đoán lại</text>
+<polyline points="670,610 745,610 745,778 800,778 800,800" fill="none" stroke="#087F8C" stroke-width="3"/>
+<polygon points="800.0,800.0 794.0,788.5 806.0,788.5" fill="#087F8C"/>
+<polyline points="250,850 25,850 25,302 90,302" fill="none" stroke="#087F8C" stroke-width="3"/>
+<polygon points="90.0,302.0 78.5,308.0 78.5,296.0" fill="#087F8C"/>
+<text x="92.0" y="706.5" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#18334B">Khi chờ suy luận: giữ tư thế lúc gửi, mô phỏng vẫn chạy.</text>
+<rect x="50" y="925" width="1500" height="62" rx="16" fill="#E8EFF7" stroke="#E8EFF7" stroke-width="2"/>
+<text x="72.0" y="963.4" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#18334B">Khoảng 1.6 giây chỉ là thời gian thực thi, chưa kể chờ suy luận; quy trình không chấm điểm hay tìm kiếm ứng viên.</text>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="600" viewBox="0 0 1100 600" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+  <title>Bản đồ kiến thức Chương 5</title>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker>
+  </defs>
+  <rect width="1100" height="600" fill="#ffffff"/>
+  <text x="550" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Bản đồ kiến thức Chương 5: từ "end effector phải tới đâu" tới "khớp xoay thế nào"</text>
+
+  
+  <text x="160" y="76" text-anchor="middle" font-size="15" font-weight="700" fill="#64748b">Nền tảng (phần 1, 2)</text>
+  <text x="450" y="76" text-anchor="middle" font-size="15" font-weight="700" fill="#64748b">Động học (phần 3, 4)</text>
+  <text x="745" y="76" text-anchor="middle" font-size="15" font-weight="700" fill="#64748b">Điều khiển (phần 5, 6)</text>
+  <text x="985" y="76" text-anchor="middle" font-size="15" font-weight="700" fill="#64748b">Code tương ứng</text>
+
+  <g font-size="15" fill="#0f172a" text-anchor="middle">
+    <rect x="40" y="95" width="240" height="70" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="160" y="124" font-weight="700">Không gian khớp q / tác vụ T</text>
+    <text x="160" y="148" font-size="13">Vị trí, hướng, biến đổi, radian</text>
+
+    <rect x="40" y="190" width="240" height="70" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="160" y="219" font-weight="700">Hệ arm_base_link</text>
+    <text x="160" y="243" font-size="13">Hệ chung cho mọi đích FK/IK</text>
+
+    <rect x="40" y="285" width="240" height="70" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="160" y="314" font-weight="700">Hai tay 7 bậc tự do G2</text>
+    <text x="160" y="338" font-size="13">Tên khớp, giới hạn, HOME, dấu gương</text>
+
+    <rect x="330" y="95" width="240" height="70" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+    <text x="450" y="124" font-weight="700">Động học thuận FK</text>
+    <text x="450" y="148" font-size="13">Nhân từng đoạn (DH / URDF)</text>
+
+    <rect x="330" y="190" width="240" height="70" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+    <text x="450" y="219" font-weight="700">Jacobian hình học J(q)</text>
+    <text x="450" y="243" font-size="13">Jv,i = zi × (pee − pi)，Jω,i = zi</text>
+
+    <rect x="330" y="285" width="240" height="70" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+    <text x="450" y="314" font-weight="700">IK số DLS</text>
+    <text x="450" y="338" font-size="13">Có hãm + null space + giới hạn</text>
+
+    <rect x="330" y="380" width="240" height="70" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+    <text x="450" y="409" font-weight="700">Bản kỹ thuật: Lula IK</text>
+    <text x="450" y="433" font-size="13">Ba tầng fallback (bổ sung)</text>
+
+    <rect x="625" y="95" width="240" height="70" rx="12" fill="#fff7ed" stroke="#d97706" stroke-width="2"/>
+    <text x="745" y="124" font-weight="700">Quỹ đạo bậc ba</text>
+    <text x="745" y="148" font-size="13">s(τ) = 3τ² − 2τ³</text>
+
+    <rect x="625" y="190" width="240" height="70" rx="12" fill="#fff7ed" stroke="#d97706" stroke-width="2"/>
+    <text x="745" y="219" font-weight="700">Vòng kín PD khớp</text>
+    <text x="745" y="243" font-size="13">PhysX drive / PD tốc độ</text>
+
+    <rect x="625" y="285" width="240" height="70" rx="12" fill="#fff7ed" stroke="#d97706" stroke-width="2"/>
+    <text x="745" y="314" font-weight="700">Đồng bộ hai tay</text>
+    <text x="745" y="338" font-size="13">14 khớp gửi trong một action</text>
+
+    <rect x="625" y="380" width="240" height="70" rx="12" fill="#fff7ed" stroke="#d97706" stroke-width="2"/>
+    <text x="745" y="409" font-weight="700">Tách tác vụ gắp</text>
+    <text x="745" y="433" font-size="13">Tiền gắp → hạ → đóng → nâng</text>
+  </g>
+
+  <g font-size="13" fill="#0f172a">
+    <rect x="900" y="95" width="170" height="355" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="915" y="125">config.py</text>
+    <text x="915" y="145" fill="#64748b">Tên khớp / giới hạn / IK</text>
+    <text x="915" y="180">kinematics.py</text>
+    <text x="915" y="200" fill="#64748b">FK / Jacobian / DLS-IK</text>
+    <text x="915" y="235">arm_controller.py</text>
+    <text x="915" y="255" fill="#64748b">Quỹ đạo / một, hai tay</text>
+    <text x="915" y="290">simulation.py</text>
+    <text x="915" y="310" fill="#64748b" style="font-size: 12px;">Scene Isaac Sim / đọc pose</text>
+    <text x="915" y="345">demo_joint_control.py</text>
+    <text x="915" y="370">demo_fk_ik.py</text>
+    <text x="915" y="395">demo_target_position.py</text>
+    <text x="915" y="420" fill="#64748b">Ba thí nghiệm chạy được</text>
+  </g>
+
+  <g stroke="#475569" stroke-width="2" fill="none" marker-end="url(#arr)">
+    <line x1="280" y1="130" x2="322" y2="130"/>
+    <line x1="450" y1="165" x2="450" y2="182"/>
+    <line x1="450" y1="260" x2="450" y2="277"/>
+    <line x1="570" y1="320" x2="617" y2="138"/>
+    <line x1="745" y1="165" x2="745" y2="182"/>
+    <line x1="745" y1="260" x2="745" y2="277"/>
+    <line x1="745" y1="355" x2="745" y2="372"/>
+    <line x1="280" y1="320" x2="322" y2="320"/>
+    <line x1="280" y1="225" x2="322" y2="225"/>
+  </g>
+  <path d="M745 450 L745 520 L450 520 L450 458" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+  <text x="600" y="545" text-anchor="middle" font-size="13" fill="#475569">Thực thi xong đọc góc khớp thật, dùng FK đối chiếu sai số end effector với pose USD (kiểm chứng vòng kín)</text>
+  <text x="550" y="585" text-anchor="middle" font-size="13" fill="#64748b">Xanh dương: nền tảng Xanh lá: thuật toán động học Cam: quỹ đạo và điều khiển Xám: module code</text>
+</svg>

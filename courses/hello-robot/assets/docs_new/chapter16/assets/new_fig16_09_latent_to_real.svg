@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="1000" height="500" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+  <defs>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="500" fill="#ffffff"/>
+  <text x="500" y="32" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">Động tác tiềm ẩn được "đổi giao diện" sang động tác thật 16 chiều của G2 thế nào</text>
+
+  
+  <rect x="30" y="56" width="440" height="370" rx="12" fill="#f6f8fc" stroke="#b8c6de"/>
+  <text x="250" y="84" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f4f8a">Stage 2：training_mode = pretrain</text>
+  <rect x="70" y="104" width="360" height="50" rx="6" fill="#fff3d6" stroke="#d1a032"/>
+  <text x="250" y="126" text-anchor="middle" font-size="14" fill="#333">Giám sát: latent_action_dim14 (14 chiều)</text>
+  <text x="250" y="145" text-anchor="middle" font-size="12" fill="#777">Không có initial_state</text>
+  <rect x="70" y="176" width="360" height="50" rx="6" fill="#dbe8f8" stroke="#4a7fc1"/>
+  <text x="250" y="198" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f4f8a">input_encoder = ActionEncoder</text>
+  <text x="250" y="217" text-anchor="middle" font-size="12" fill="#333">Chỉ mã hoá chuỗi có nhiễu</text>
+  <rect x="70" y="248" width="360" height="60" rx="6" fill="#e3e3e3" stroke="#888"/>
+  <text x="250" y="272" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">30 tầng action expert + QKV liên hợp</text>
+  <text x="250" y="294" text-anchor="middle" font-size="12" fill="#333">Học cấu trúc chung "biến đổi ảnh ↔ chuyển động"</text>
+  <rect x="70" y="330" width="360" height="50" rx="6" fill="#dbe8f8" stroke="#4a7fc1"/>
+  <text x="250" y="352" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f4f8a">decoder → vận tốc 14 chiều</text>
+  <text x="250" y="371" text-anchor="middle" font-size="12" fill="#333">Đầu ra ở không gian tiềm ẩn</text>
+  <line x1="250" y1="154" x2="250" y2="174" stroke="#555" stroke-width="2" marker-end="url(#b)"/>
+  <line x1="250" y1="226" x2="250" y2="246" stroke="#555" stroke-width="2" marker-end="url(#b)"/>
+  <line x1="250" y1="308" x2="250" y2="328" stroke="#555" stroke-width="2" marker-end="url(#b)"/>
+
+  
+  <rect x="530" y="56" width="440" height="370" rx="12" fill="#fdf7ef" stroke="#e0b98a"/>
+  <text x="750" y="84" text-anchor="middle" font-size="17" font-weight="bold" fill="#8a4f10">Stage 3 (chương này): training_mode = finetune</text>
+  <rect x="570" y="104" width="360" height="50" rx="6" fill="#fff3d6" stroke="#d1a032"/>
+  <text x="750" y="126" text-anchor="middle" font-size="14" fill="#333">Giám sát: commands (mục tiêu tuyệt đối 16 chiều)</text>
+  <text x="750" y="145" text-anchor="middle" font-size="12" fill="#777">Điều kiện: qpos (trạng thái đo 16 chiều)</text>
+  <rect x="570" y="176" width="360" height="50" rx="6" fill="#fde3c6" stroke="#d98a2b"/>
+  <text x="750" y="198" text-anchor="middle" font-size="14" font-weight="bold" fill="#8a4f10">input_encoder = StateActionEncoder</text>
+  <text x="750" y="217" text-anchor="middle" font-size="12" fill="#333">Dựng mới, huấn luyện đủ (không nạp Stage 2)</text>
+  <rect x="570" y="248" width="360" height="60" rx="6" fill="#e3e3e3" stroke="#888"/>
+  <text x="750" y="272" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">Cùng thân 30 tầng: đóng băng + LoRA</text>
+  <text x="750" y="294" text-anchor="middle" font-size="12" fill="#333">Khoá QKV được remap rồi nạp</text>
+  <rect x="570" y="330" width="360" height="50" rx="6" fill="#fde3c6" stroke="#d98a2b"/>
+  <text x="750" y="352" text-anchor="middle" font-size="14" font-weight="bold" fill="#8a4f10">decoder → vận tốc 16 chiều</text>
+  <text x="750" y="371" text-anchor="middle" font-size="12" fill="#333">Dựng mới, huấn luyện đủ</text>
+  <line x1="750" y1="154" x2="750" y2="174" stroke="#555" stroke-width="2" marker-end="url(#b)"/>
+  <line x1="750" y1="226" x2="750" y2="246" stroke="#555" stroke-width="2" marker-end="url(#b)"/>
+  <line x1="750" y1="308" x2="750" y2="328" stroke="#555" stroke-width="2" marker-end="url(#b)"/>
+
+  
+  <line x1="430" y1="278" x2="568" y2="278" stroke="#4f9a57" stroke-width="3" marker-end="url(#b)"/>
+  <text x="500" y="268" text-anchor="middle" font-size="13" fill="#2d6b33">Kế thừa</text>
+  <line x1="430" y1="201" x2="568" y2="201" stroke="#c0392b" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="500" y="193" text-anchor="middle" font-size="13" fill="#c0392b">Bỏ</text>
+  <line x1="430" y1="355" x2="568" y2="355" stroke="#c0392b" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="500" y="347" text-anchor="middle" font-size="13" fill="#c0392b">Bỏ</text>
+
+  <text x="500" y="460" text-anchor="middle" font-size="14" fill="#444">"Hai đầu giao diện thay mới, thân giữa kế thừa": động tác tiềm ẩn không được dịch từng chiều thành góc khớp,</text>
+  <text x="500" y="482" text-anchor="middle" font-size="14" fill="#444">mà định hình phần thân lúc tiền huấn luyện; giao diện động tác thật của G2 do Stage 3 học lại.</text>
+</svg>

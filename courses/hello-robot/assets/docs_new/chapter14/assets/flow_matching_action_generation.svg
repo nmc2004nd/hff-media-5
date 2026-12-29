@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="670" viewBox="0 0 1100 670">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker>
+    <marker id="orange" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#ea580c"/></marker>
+    <style>.t{font-family:'Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif;fill:#0f172a}.b{font-weight:700}.h{font-size:25px}.m{font-size:18px}.s{font-size:14px}.xs{font-size:12px}</style>
+  </defs>
+  <rect width="1100" height="670" fill="#f8fafc"/>
+  <text x="550" y="40" text-anchor="middle" class="t b h">Flow Matching: vận chuyển nhiễu ngẫu nhiên thành action chunk liên tục</text>
+  <text x="550" y="68" text-anchor="middle" class="t s">Action expert dự đoán trường vận tốc theo quan sát hiện tại, rồi qua vài bước tích phân số sinh ra cả đoạn động tác</text>
+
+  <rect x="45" y="105" width="260" height="175" rx="18" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="175" y="138" text-anchor="middle" class="t b m">Quan sát điều kiện o</text>
+  <g class="t s">
+    <text x="78" y="173">• Ảnh camera đầu và hai cổ tay</text>
+    <text x="78" y="205">• Prompt ngôn ngữ của tác vụ</text>
+    <text x="78" y="237">• state khớp và gripper</text>
+  </g>
+  <path d="M305 193 H405" fill="none" stroke="#475569" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <rect x="420" y="105" width="255" height="175" rx="18" fill="#ede9fe" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="547" y="138" text-anchor="middle" class="t b m">Action expert vθ(A(τ), o, τ)</text>
+  <text x="547" y="172" text-anchor="middle" class="t s">Đọc động tác nhiễu hiện tại và τ</text>
+  <text x="547" y="204" text-anchor="middle" class="t s">Dự đoán hướng nên biến đổi</text>
+  <rect x="455" y="226" width="185" height="34" rx="8" fill="#ffffff" stroke="#c4b5fd"/>
+  <text x="547" y="248" text-anchor="middle" class="t xs" style="font-size: 10.56px;"><tspan x="547" dy="-0.49em" style="font-size: 10.56px;">Không hồi quy một</tspan><tspan x="547" dy="1.0em" style="font-size: 10.56px;">động tác trung bình</tspan></text>
+
+  <path d="M675 193 H770" fill="none" stroke="#ea580c" stroke-width="4" marker-end="url(#orange)"/>
+  <rect x="785" y="105" width="270" height="175" rx="18" fill="#ffedd5" stroke="#f97316" stroke-width="2"/>
+  <text x="920" y="138" text-anchor="middle" class="t b m">Tích phân số Euler</text>
+  <text x="920" y="174" text-anchor="middle" class="t s">A(τ + Δτ) = A(τ) + Δτ · vθ</text>
+  <text x="920" y="206" text-anchor="middle" class="t s">Lặp vài bước, cập nhật cả chunk</text>
+  <text x="920" y="238" text-anchor="middle" class="t xs">Mỗi bước đều có điều kiện ảnh, chữ, state</text>
+
+  <text x="70" y="340" class="t b m">Quá trình vận chuyển trong không gian động tác</text>
+  <line x1="115" y1="466" x2="1000" y2="466" stroke="#94a3b8" stroke-width="4" marker-end="url(#arrow)"/>
+  <g class="t" text-anchor="middle">
+    <text x="135" y="505" class="b s">τ = 0</text><text x="135" y="528" class="xs">Nhiễu ngẫu nhiên ε</text>
+    <text x="360" y="505" class="b s">τ = 0.33</text><text x="360" y="528" class="xs">Hình thành xu hướng</text>
+    <text x="620" y="505" class="b s">τ = 0.67</text><text x="620" y="528" class="xs">Dần liền mạch</text>
+    <text x="940" y="505" class="b s">τ = 1</text><text x="940" y="528" class="xs">Action chunk A</text>
+  </g>
+
+  <g fill="none" stroke-linecap="round">
+    <path d="M95 422 L112 388 L126 445 L143 376 L159 431 L177 398" stroke="#ef4444" stroke-width="5"/>
+    <path d="M305 428 C330 391 346 447 370 410 S407 391 426 417" stroke="#f59e0b" stroke-width="5"/>
+    <path d="M555 432 C585 414 603 389 629 405 S675 438 698 397" stroke="#0ea5e9" stroke-width="5"/>
+    <path d="M855 430 C882 421 900 398 925 397 S968 411 996 385" stroke="#22c55e" stroke-width="6"/>
+  </g>
+  <g fill="#64748b"><circle cx="135" cy="466" r="9"/><circle cx="360" cy="466" r="9"/><circle cx="620" cy="466" r="9"/><circle cx="940" cy="466" r="9"/></g>
+
+  <rect x="70" y="566" width="960" height="67" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="550" y="592" text-anchor="middle" class="t b s">Vì sao hợp với động tác robot?</text>
+  <text x="550" y="616" text-anchor="middle" class="t s">Một tác vụ có thể có nhiều quỹ đạo gắp hợp lệ; mô hình sinh biểu đạt được nhiều đỉnh, không trung bình hoá thành động tác nguy hiểm</text>
+</svg>

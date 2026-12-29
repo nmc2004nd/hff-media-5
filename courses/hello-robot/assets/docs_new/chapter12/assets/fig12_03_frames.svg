@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="940" viewBox="0 0 1500 940" role="img" aria-labelledby="title desc">
+<title id="title">Hình 12-3 | Cùng một quả táo: thống nhất toạ độ trước, rồi thống nhất thời gian</title><desc id="desc">Nét liền là quan hệ cha con TF; mũi tên lam phía dưới là thứ tự đổi dữ liệu, không phải TF phát thêm.</desc>
+<rect width="1500" height="940" fill="#F5F8FC"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#69788A"/></marker><marker id="green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#17816E"/></marker><marker id="blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2463B5"/></marker></defs>
+<text x="45" y="58" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="700" fill="#18334B" text-anchor="start">Hình 12-3 | Cùng một quả táo: thống nhất toạ độ trước, rồi thống nhất thời gian</text>
+<text x="45" y="100" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#69788A" text-anchor="start">Nét liền là quan hệ cha con TF; mũi tên lam phía dưới là thứ tự đổi dữ liệu, không phải TF phát thêm.</text>
+<rect x="50" y="150" width="330" height="120" rx="15" fill="white" stroke="#2463B5" stroke-width="2"/>
+<text x="70" y="187" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#2463B5" text-anchor="start">map</text>
+<text x="70" y="223" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start" style="font-size: 16.73px;">Đích dẫn đường xuyên phòng của Nav2</text>
+<rect x="580" y="150" width="330" height="120" rx="15" fill="white" stroke="#17816E" stroke-width="2"/>
+<text x="600" y="187" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#17816E" text-anchor="start">odom</text>
+<text x="600" y="223" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Bố trí, điểm dừng, đích gắp</text>
+<path d="M380 210 H578" fill="none" stroke="#69788A" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="398" y="174" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#69788A" text-anchor="start">AMCL hoặc SLAM</text>
+<text x="411" y="246" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#69788A" text-anchor="start">phát, chọn một</text>
+<rect x="580" y="345" width="330" height="115" rx="15" fill="white" stroke="#2463B5" stroke-width="2"/>
+<text x="600" y="382" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#2463B5" text-anchor="start">base_link</text>
+<text x="600" y="418" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">X trước / Y trái / Z lên</text>
+<path d="M745 270 V343" fill="none" stroke="#69788A" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="765" y="309" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#69788A" text-anchor="start">bridge: pose thật của khung gầm</text>
+<rect x="50" y="565" width="390" height="130" rx="15" fill="white" stroke="#17816E" stroke-width="2"/>
+<text x="70" y="602" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#17816E" text-anchor="start">camera_optical_frame</text>
+<text x="70" y="638" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">X phải / Y xuống / Z trước</text>
+<text x="70" y="669" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start" style="font-size: 20.32px;">RGB-D đo được điểm táo trong camera</text>
+<rect x="510" y="565" width="230" height="130" rx="15" fill="white" stroke="#2463B5" stroke-width="2"/>
+<text x="530" y="602" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#2463B5" text-anchor="start">base_scan</text>
+<text x="530" y="638" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start" style="font-size: 16.99px;">Laser mô phỏng hai chiều</text>
+<rect x="810" y="565" width="640" height="130" rx="15" fill="white" stroke="#2463B5" stroke-width="2"/>
+<text x="830" y="602" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#2463B5" text-anchor="start">arm_base_link → link tay phải → TCP</text>
+<text x="830" y="638" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">TCP = gripper_r_center_link</text>
+<text x="830" y="669" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Cầu nối phát gốc tay; RSP phát TF trong tay phải</text>
+<path d="M630 460 V505 H245 V563" fill="none" stroke="#69788A" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="280" y="494" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#69788A" text-anchor="start">bridge</text>
+<path d="M690 460 V535 H625 V563" fill="none" stroke="#69788A" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="513" y="532" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#69788A" text-anchor="start">bridge</text>
+<path d="M850 460 V505 H1100 V563" fill="none" stroke="#69788A" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="1030" y="491" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#69788A" text-anchor="start">bridge + RSP</text>
+<rect x="50" y="740" width="1400" height="145" rx="15" fill="#EAF1FC" stroke="#2463B5" stroke-width="2"/>
+<text x="75" y="776" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#2463B5" text-anchor="start">Pixel + độ sâu</text>
+<path d="M350 770 H415" fill="none" stroke="#2463B5" stroke-width="3" marker-end="url(#blue)"/>
+<text x="435" y="776" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#2463B5" text-anchor="start">Điểm camera</text>
+<path d="M585 770 H665" fill="none" stroke="#2463B5" stroke-width="3" marker-end="url(#blue)"/>
+<text x="685" y="776" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#2463B5" text-anchor="start">TF cùng lúc</text>
+<path d="M845 770 H925" fill="none" stroke="#2463B5" stroke-width="3" marker-end="url(#blue)"/>
+<text x="945" y="776" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#2463B5" text-anchor="start">Pose gắp odom → MoveIt</text>
+<text x="75" y="819" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#18334B" text-anchor="start">RGB, độ sâu, nội tham số, đám mây điểm: chung dấu thời gian t; đổi toạ độ cũng tra TF(t), không ghép bừa "TF mới nhất".</text>
+<text x="75" y="857" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#18334B" text-anchor="start">Dữ liệu dẫn đường dùng ngược cùng bộ biến đổi: đích dừng odom trong task.yaml → đích map → Nav2.</text>
+<text x="50" y="922" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#BC641D" text-anchor="start">Đọc hình: khung gầm di chuyển rồi thì vị trí camera và cánh tay đều đổi; ảnh cũ, ứng viên cũ không dùng lại thẳng được.</text>
+</svg>

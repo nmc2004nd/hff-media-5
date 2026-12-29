@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="900" viewBox="0 0 1500 900" role="img" aria-labelledby="title desc">
+<title id="title">Hình 9-1 | Nhìn thấy, lập kế hoạch, gắp đặt, rồi quan sát lại</title><desc id="desc">Mũi tên là thứ tự dữ liệu hoặc thực thi; hai backend gắp chỉ thay khâu sinh ứng viên, không thay bộ điều khiển.</desc>
+<rect width="1500" height="900" fill="#F5F8FC"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#69788A"/></marker></defs>
+<text x="45" y="58" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="700" fill="#18334B">Hình 9-1 | Nhìn thấy, lập kế hoạch, gắp đặt, rồi quan sát lại</text>
+<text x="45" y="100" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#69788A">Mũi tên là thứ tự dữ liệu hoặc thực thi; hai backend gắp chỉ thay khâu sinh ứng viên, không thay bộ điều khiển.</text>
+<rect x="50" y="150" width="320" height="125" rx="15" fill="white" stroke="#2463B5" stroke-width="2"/>
+<text x="70" y="187" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#2463B5">Quan sát RGB-D</text>
+<text x="70" y="224" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B">Ảnh và độ sâu cùng thời điểm</text>
+<text x="70" y="255" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" style="font-size: 18.28px;">Tham số camera + trạng thái robot</text>
+<rect x="410" y="150" width="320" height="125" rx="15" fill="white" stroke="#2463B5" stroke-width="2"/>
+<text x="430" y="187" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#2463B5">Phát hiện YOLO</text>
+<text x="430" y="224" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B">Lớp và khung bao hai chiều</text>
+<text x="430" y="255" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B">Tìm "chỗ nào có gì"</text>
+<rect x="770" y="150" width="320" height="125" rx="15" fill="white" stroke="#2463B5" stroke-width="2"/>
+<text x="790" y="187" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#2463B5">Phân đoạn SAM2</text>
+<text x="790" y="224" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B">Khung phát hiện làm prompt</text>
+<text x="790" y="255" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B">Được mask từng thực thể</text>
+<rect x="1130" y="150" width="320" height="125" rx="15" fill="white" stroke="#2463B5" stroke-width="2"/>
+<text x="1150" y="187" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#2463B5" style="font-size: 21.04px;">Chiếu ngược, đám mây điểm</text>
+<text x="1150" y="224" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B">Điểm mục tiêu + điểm scene</text>
+<text x="1150" y="255" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B">Khớp bàn, khử nhiễu, tư thế</text>
+<path d="M370 212 H408" fill="none" stroke="#69788A" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M730 212 H768" fill="none" stroke="#69788A" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M1090 212 H1128" fill="none" stroke="#69788A" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M1290 275 V310 H570 V350" fill="none" stroke="#69788A" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M970 310 V350" fill="none" stroke="#69788A" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="410" y="350" width="320" height="125" rx="15" fill="white" stroke="#17816E" stroke-width="2"/>
+<text x="430" y="387" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#17816E">Backend hình học</text>
+<text x="430" y="424" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B">Lấy mẫu trục, bề rộng, độ cao</text>
+<text x="430" y="455" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" style="font-size: 20.61px;">Quy tắc giải thích được, dễ dạy</text>
+<rect x="810" y="350" width="320" height="125" rx="15" fill="white" stroke="#7452AE" stroke-width="2"/>
+<text x="830" y="387" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#7452AE">Backend GraspGenX</text>
+<text x="830" y="424" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" style="font-size: 20.72px;">Điểm mục tiêu + mô tả gripper</text>
+<text x="830" y="455" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B">Model học sinh và chấm điểm</text>
+<text x="756" y="420" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" font-weight="700" fill="#69788A">hoặc</text>
+<path d="M570 475 V500 H750 V535" fill="none" stroke="#69788A" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M970 475 V500 H750" fill="none" stroke="#69788A" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="50" y="360" width="310" height="150" rx="15" fill="white" stroke="#69788A" stroke-width="2"/>
+<text x="70" y="397" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#69788A" style="font-size: 21.47px;">Ranh giới của ground truth</text>
+<text x="70" y="434" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" style="font-size: 18.45px;">Để thu nhãn, kiểm chứng kết quả</text>
+<text x="70" y="465" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" style="font-size: 20.3px;">Kết quả có ảnh hưởng thực thi</text>
+<text x="70" y="496" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B">Không cho thẳng toạ độ gắp</text>
+<rect x="600" y="535" width="320" height="125" rx="15" fill="white" stroke="#17816E" stroke-width="2"/>
+<text x="620" y="572" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#17816E" style="font-size: 24.75px;">Lọc ứng viên thống nhất</text>
+<text x="620" y="609" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" style="font-size: 17.4px;">TCP, độ mở, góc nghiêng, khoảng hở</text>
+<text x="620" y="640" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B">Giữ ứng viên hợp lệ hình học</text>
+<path d="M920 597 H1028" fill="none" stroke="#69788A" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="1030" y="535" width="420" height="125" rx="15" fill="white" stroke="#BC641D" stroke-width="2"/>
+<text x="1050" y="572" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#BC641D">Lập đường đi đầy đủ</text>
+<text x="1050" y="609" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B">IK pose đủ + kiểm tra va chạm</text>
+<text x="1050" y="640" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B">Lập cả gắp, đặt, về rồi mới chạy</text>
+<path d="M1240 660 V715" fill="none" stroke="#69788A" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="1030" y="715" width="420" height="125" rx="15" fill="white" stroke="#BC641D" stroke-width="2"/>
+<text x="1050" y="752" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#BC641D">Kiểm tra lại và gắp đặt vật lý</text>
+<text x="1050" y="789" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B">Quan sát lại → kẹp chặt → nâng</text>
+<text x="1050" y="820" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B">Vận chuyển → nhả → kiểm tra đặt</text>
+<path d="M1030 777 H922" fill="none" stroke="#69788A" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="600" y="715" width="320" height="125" rx="15" fill="white" stroke="#17816E" stroke-width="2"/>
+<text x="620" y="752" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#17816E">Có tiếp tục không?</text>
+<text x="620" y="789" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B">Xong: về chỗ quan sát, lượt kế</text>
+<text x="620" y="820" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" style="font-size: 20.25px;">Thất bại/không kế hoạch: dừng</text>
+<path d="M600 777 H372" fill="none" stroke="#69788A" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="50" y="715" width="320" height="125" rx="15" fill="white" stroke="#2463B5" stroke-width="2"/>
+<text x="70" y="752" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#2463B5">Lấy lại RGB-D</text>
+<text x="70" y="789" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B">Không dùng lại toạ độ vật cũ</text>
+<text x="70" y="820" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" style="font-size: 18.33px;">Vùng đã đặt không còn là mục tiêu</text>
+<path d="M50 777 H25 V212 H48" fill="none" stroke="#69788A" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="50" y="883" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#BC641D">Khi chờ suy luận, vật lý không tiến; đây là vòng kín theo từng lượt, không phải bám và chặn bắt liên tục vật chuyển động nhanh.</text>
+</svg>

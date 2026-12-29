@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3b6fd8"/>
+    </marker>
+  </defs>
+  <rect width="900" height="430" fill="#fff"/>
+  <text x="450" y="30" text-anchor="middle" font-size="19" font-weight="bold" fill="#222">Các độ cao then chốt khi đặt (nhìn ngang minh hoạ, số liệu tính từ task.yaml và mission.cpp)</text>
+
+  
+  <rect x="80" y="356" width="520" height="50" fill="#cfd8dc" stroke="#78909c"/>
+  <text x="340" y="386" text-anchor="middle" font-size="12.5">Bàn xa table: tâm z 0.848 + nửa dày 0.04 → mặt bàn 0.888 m</text>
+  <rect x="200" y="348" width="240" height="8" fill="#90a4ae" stroke="#546e7a"/>
+
+  <g font-size="12.5">
+    <line x1="450" y1="348" x2="880" y2="348" stroke="#546e7a" stroke-dasharray="4,3"/>
+    <text x="880" y="342" text-anchor="end" fill="#546e7a">0.896 m mặt trên tấm nhận board_z = 0.892 + 0.008/2</text>
+
+    <line x1="450" y1="303" x2="880" y2="303" stroke="#3b6fd8" stroke-dasharray="4,3"/>
+    <text x="880" y="297" text-anchor="end" fill="#3b6fd8">0.941 m độ cao TCP khi đặt board_z + 0.045</text>
+
+    <line x1="450" y1="273" x2="880" y2="273" stroke="#c94040" stroke-dasharray="4,3"/>
+    <text x="880" y="267" text-anchor="end" fill="#c94040">0.971 m cận trên Z kiểm chứng đặt board_z + 0.075</text>
+
+    <line x1="450" y1="132" x2="880" y2="132" stroke="#2e8b57" stroke-dasharray="4,3"/>
+    <text x="880" y="126" text-anchor="end" fill="#2e8b57">1.112 m điểm trên TRANSFER: z tâm tray + 0.22</text>
+  </g>
+
+  
+  <circle cx="320" cy="323" r="25" fill="#e57373" stroke="#b71c1c"/>
+  <circle cx="320" cy="303" r="4" fill="#1d3f8f"/>
+  <text x="352" y="330" font-size="12" fill="#b71c1c">Táo</text>
+  <rect x="298" y="120" width="44" height="22" rx="4" fill="#e8f0fe" stroke="#3b6fd8"/>
+  <text x="320" y="136" text-anchor="middle" font-size="11">above</text>
+  <line x1="320" y1="144" x2="320" y2="292" stroke="#3b6fd8" stroke-width="2" marker-end="url(#a)"/>
+  <text x="120" y="200" font-size="12.5" fill="#1d3f8f">PLACE: hạ thẳng Descartes 17.1 cm</text>
+  <text x="120" y="220" font-size="12.5" fill="#1d3f8f">Mở gripper rồi RETREAT rút lên theo đường cũ</text>
+  <text x="120" y="80" font-size="12" fill="#555">Tỉ lệ dọc 1 cm = 10 px (chỉ minh hoạ, chiều ngang không theo tỉ lệ)</text>
+</svg>

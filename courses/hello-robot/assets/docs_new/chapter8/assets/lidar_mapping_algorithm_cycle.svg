@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="620" viewBox="0 0 1160 620">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315b7d"/></marker>
+    <style>
+      .title{font:700 25px Arial,"Microsoft YaHei",sans-serif;fill:#17324d}
+      .label{font:700 17px Arial,"Microsoft YaHei",sans-serif;fill:#17324d}
+      .small{font:14px Arial,"Microsoft YaHei",sans-serif;fill:#38546b}
+      .box1{fill:#eef7ff;stroke:#4b83ad;stroke-width:2}
+      .box2{fill:#eefaf5;stroke:#2a9d8f;stroke-width:2}
+      .box3{fill:#fff4e8;stroke:#d18b47;stroke-width:2}
+      .arrow{stroke:#315b7d;stroke-width:3;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1160" height="620" rx="18" fill="#fbfdff" stroke="#c8d7e3"/>
+  <text x="580" y="42" text-anchor="middle" class="title">Vòng lặp thuật toán đầy đủ đưa một frame quét laser vào bản đồ</text>
+
+  <rect x="45" y="95" width="180" height="100" rx="15" class="box1"/>
+  <text x="135" y="128" text-anchor="middle" class="label">1. Lấy bản quét</text>
+  <text x="135" y="158" text-anchor="middle" class="small">XYZ + intensity trái, phải</text>
+  <text x="135" y="181" text-anchor="middle" class="small">Ghi gốc tia của từng lidar</text>
+
+  <rect x="275" y="95" width="180" height="100" rx="15" class="box1"/>
+  <text x="365" y="128" text-anchor="middle" class="label">2. Tiền xử lý</text>
+  <text x="365" y="158" text-anchor="middle" class="small" style="font-size: 13.29px;">Điểm hỏng, tầm đo, lấy mẫu</text>
+  <text x="365" y="181" text-anchor="middle" class="small">Giảm mẫu voxel, hợp nhất</text>
+
+  <rect x="505" y="95" width="180" height="100" rx="15" class="box3"/>
+  <text x="595" y="128" text-anchor="middle" class="label" style="font-size: 15.64px;">3. Dự đoán pose robot</text>
+  <text x="595" y="158" text-anchor="middle" class="small" style="font-size: 11.66px;">Tốc độ bánh / IMU / frame trước</text>
+  <text x="595" y="181" text-anchor="middle" class="small">Được T_pred</text>
+
+  <rect x="735" y="95" width="180" height="100" rx="15" class="box3"/>
+  <text x="825" y="128" text-anchor="middle" class="label">4. Ghép để sửa pose</text>
+  <text x="825" y="158" text-anchor="middle" class="small">scan-to-scan / scan-to-map</text>
+  <text x="825" y="181" text-anchor="middle" class="small">Được pose hiện tại T_k</text>
+
+  <rect x="965" y="95" width="150" height="100" rx="15" class="box2"/>
+  <text x="1040" y="128" text-anchor="middle" class="label" style="font-size: 16.36px;">5. Biến đổi toạ độ</text>
+  <text x="1040" y="158" text-anchor="middle" class="small">base_link → map</text>
+  <text x="1040" y="181" text-anchor="middle" class="small">p_m = T_k p_b</text>
+
+  <line x1="225" y1="145" x2="275" y2="145" class="arrow"/>
+  <line x1="455" y1="145" x2="505" y2="145" class="arrow"/>
+  <line x1="685" y1="145" x2="735" y2="145" class="arrow"/>
+  <line x1="915" y1="145" x2="965" y2="145" class="arrow"/>
+
+  <rect x="215" y="295" width="290" height="120" rx="17" class="box2"/>
+  <text x="360" y="330" text-anchor="middle" class="label">6A. Cập nhật lưới chiếm dụng 2D</text>
+  <text x="360" y="361" text-anchor="middle" class="small">Lọc độ cao → tia gần nhất theo góc</text>
+  <text x="360" y="386" text-anchor="middle" class="small" style="font-size: 13.27px;">Dọc đường trống, cuối bị chiếm, cộng log-odds</text>
+
+  <rect x="655" y="295" width="290" height="120" rx="17" class="box2"/>
+  <text x="800" y="330" text-anchor="middle" class="label">6B. Cập nhật bản đồ voxel 3D</text>
+  <text x="800" y="361" text-anchor="middle" class="small">Lọc độ cao / mặt đất → chỉ mục voxel</text>
+  <text x="800" y="386" text-anchor="middle" class="small" style="font-size: 12.92px;">Cộng dồn XYZI và số đếm, xuất điểm trung bình</text>
+
+  <path d="M1040 195 C1040 245 800 245 800 295" class="arrow"/>
+  <path d="M1040 195 C1040 260 360 235 360 295" class="arrow"/>
+
+  <rect x="325" y="485" width="510" height="90" rx="17" fill="#f3effb" stroke="#8168a8" stroke-width="2"/>
+  <text x="580" y="520" text-anchor="middle" class="label">7. Keyframe, khép vòng và tối ưu toàn cục</text>
+  <text x="580" y="551" text-anchor="middle" class="small" style="font-size: 13.24px;">Về lại chỗ cũ → thêm ràng buộc khép vòng → tối ưu pose lịch sử → dựng lại bản đồ</text>
+
+  <path d="M360 415 C360 455 470 455 470 485" class="arrow"/>
+  <path d="M800 415 C800 455 690 455 690 485" class="arrow"/>
+  <path d="M325 530 C120 530 80 300 135 195" class="arrow"/>
+</svg>

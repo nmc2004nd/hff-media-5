@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="960" viewBox="0 0 1500 960" role="img" aria-labelledby="title desc">
+<title id="title">Hình 12-4 | Từ "dẫn đường thành công" tới "vươn tay được" còn mấy lượt kiểm tra</title><desc id="desc">Bộ kiểm tra tới đích, bộ điều khiển dừng tinh, ngưỡng tác vụ mỗi thứ một tầng; không phải ba cách viết của một dung sai.</desc>
+<rect width="1500" height="960" fill="#F5F8FC"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#69788A"/></marker><marker id="green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#17816E"/></marker><marker id="blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2463B5"/></marker></defs>
+<text x="45" y="58" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="700" fill="#18334B" text-anchor="start">Hình 12-4 | Từ "dẫn đường thành công" tới "vươn tay được" còn mấy lượt kiểm tra</text>
+<text x="45" y="100" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#69788A" text-anchor="start">Bộ kiểm tra tới đích, bộ điều khiển dừng tinh, ngưỡng tác vụ mỗi thứ một tầng; không phải ba cách viết của một dung sai.</text>
+<rect x="45" y="145" width="425" height="130" rx="15" fill="white" stroke="#2463B5" stroke-width="2"/>
+<text x="65" y="182" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#2463B5" text-anchor="start">① Dẫn đường thường: tới gần</text>
+<text x="65" y="218" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">/navigate_to_pose</text>
+<text x="65" y="249" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">XY / hướng thường: 0.08 m / 0.12 rad</text>
+<rect x="535" y="145" width="425" height="130" rx="15" fill="white" stroke="#2463B5" stroke-width="2"/>
+<text x="555" y="182" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#2463B5" text-anchor="start">② SETTLE: chờ dừng vững thật</text>
+<text x="555" y="218" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start" style="font-size: 19.81px;">Yêu cầu ARM; kiểm tra tốc độ đo của /odom</text>
+<text x="555" y="249" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start" style="font-size: 19.82px;">Liên tục thoả điều kiện dừng vững quá 0.5 s</text>
+<path d="M470 210 H533" fill="none" stroke="#69788A" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="535" y="345" width="425" height="145" rx="15" fill="white" stroke="#BC641D" stroke-width="2"/>
+<text x="555" y="382" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#BC641D" text-anchor="start">③ Kiểm lại đích dừng gốc</text>
+<text x="555" y="418" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">odom → base_link mới</text>
+<text x="555" y="449" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Vị trí, hướng thật có đạt ngưỡng tác vụ?</text>
+<path d="M748 275 V343" fill="none" stroke="#69788A" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1025" y="345" width="425" height="145" rx="15" fill="white" stroke="#17816E" stroke-width="2"/>
+<text x="1045" y="382" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#17816E" text-anchor="start">⑤ Kiểm lại liên tục lần cuối</text>
+<text x="1045" y="418" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Sai số ≤ 0.06 m / 0.05 rad</text>
+<text x="1045" y="449" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start" style="font-size: 20.81px;">Duy trì 0.5 s; TF cập nhật; ARM được phép</text>
+<path d="M960 415 H1023" fill="none" stroke="#17816E" stroke-width="3" marker-end="url(#green)"/>
+<text x="977" y="396" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#17816E" text-anchor="start">Rồi</text>
+<rect x="45" y="575" width="915" height="145" rx="15" fill="white" stroke="#2463B5" stroke-width="2"/>
+<text x="65" y="612" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#2463B5" text-anchor="start">④ Cần dừng tinh: DOCK → SETTLE lần nữa</text>
+<text x="65" y="648" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Chỉ sinh đường ngắn khi khoảng cách ≤ 0.30 m, chênh hướng ≤ 0.35 rad</text>
+<text x="65" y="679" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Chuyển NAV, gọi /follow_path; dung sai trong Dock: 0.025 m / 0.02 rad</text>
+<text x="65" y="710" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Dừng tinh xong lại dừng vững, về ARM; không gắp ngay</text>
+<path d="M680 490 V573" fill="none" stroke="#69788A" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="700" y="541" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#2463B5" text-anchor="start">Không, nhưng trong phạm vi dừng tinh</text>
+<path d="M960 650 H1238 V492" fill="none" stroke="#17816E" stroke-width="3" marker-end="url(#green)"/>
+<text x="1060" y="598" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#17816E" text-anchor="start">Dừng tinh xong</text>
+<rect x="1025" y="765" width="425" height="100" rx="15" fill="white" stroke="#17816E" stroke-width="2"/>
+<text x="1045" y="802" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#17816E" text-anchor="start">Được vươn tay</text>
+<text x="1045" y="838" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start">Vào nhận thức mới và gắp ở bàn hiện tại</text>
+<path d="M1350 490 V763" fill="none" stroke="#17816E" stroke-width="3" marker-end="url(#green)"/>
+<text x="1370" y="692" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#17816E" text-anchor="start">Đạt</text>
+<rect x="45" y="345" width="425" height="145" rx="15" fill="white" stroke="#B64444" stroke-width="2"/>
+<text x="65" y="382" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#B64444" text-anchor="start">Lối ra thất bại: FAILED</text>
+<text x="65" y="418" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start" style="font-size: 18.42px;">Vượt phạm vi, quá hạn hoặc kiểm lại hỏng</text>
+<text x="65" y="449" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#18334B" text-anchor="start" style="font-size: 17.3px;">Dừng khung gầm, giữ cánh tay, không cố vươn tay</text>
+<path d="M535 415 H472" fill="none" stroke="#69788A" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="485" y="398" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#B64444" text-anchor="middle">Thất bại</text>
+<text x="45" y="786" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#18334B" text-anchor="start">Căn cứ dừng vững: tốc độ phẳng &lt; 0.015 m/s,</text>
+<text x="45" y="821" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#18334B" text-anchor="start">|tốc độ góc| &lt; 0.025 rad/s; không chỉ nhìn lệnh tốc độ không.</text>
+<text x="45" y="917" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#BC641D" text-anchor="start">Đọc hình: tới "gần bàn" không bằng tay với tới; dừng vững trước, kiểm lại, cần thì dừng tinh tốc độ thấp.</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="520" fill="#ffffff"/>
+  <text x="600" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Link capsule và AABB: đổi "đoạn dày chạm hộp" thành "đoạn mảnh chạm hộp nở to"</text>
+
+  
+  <rect x="30" y="55" width="560" height="440" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="310" y="84" text-anchor="middle" font-size="16" font-weight="700">Bài toán gốc: capsule bán kính r và AABB</text>
+  <rect x="330" y="180" width="160" height="180" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="410" y="275" text-anchor="middle" font-size="14" fill="#b91c1c">AABB vật cản</text>
+  <line x1="90" y1="400" x2="330" y2="230" stroke="#93c5fd" stroke-width="44" stroke-linecap="round"/>
+  <line x1="90" y1="400" x2="330" y2="230" stroke="#1d4ed8" stroke-width="3"/>
+  <circle cx="90" cy="400" r="5" fill="#1d4ed8"/><circle cx="330" cy="230" r="5" fill="#1d4ed8"/>
+  <text x="70" y="438" font-size="13">start (điểm khớp i)</text>
+  <text x="250" y="200" font-size="13">end (điểm khớp i+1)</text>
+  <path d="M200 322 L214 342" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="140" y="300" font-size="13" fill="#334155">Bán kính r = link_radius</text>
+  <text x="60" y="476" font-size="13" fill="#475569">Xét thẳng "capsule có chồng lên hộp không" phải xử lý góc bo, khá rườm rà</text>
+
+  
+  <rect x="610" y="55" width="560" height="440" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="890" y="84" text-anchor="middle" font-size="16" font-weight="700">Xấp xỉ tương đương: đoạn thẳng và AABB nở (Slab)</text>
+  <rect x="888" y="158" width="204" height="224" fill="#fff1f2" stroke="#f43f5e" stroke-width="2" stroke-dasharray="8 5"/>
+  <rect x="910" y="180" width="160" height="180" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="990" y="400" text-anchor="middle" font-size="13" fill="#be123c">Mỗi cạnh nới inflation = r + safety_margin</text>
+  <line x1="670" y1="400" x2="910" y2="230" stroke="#1d4ed8" stroke-width="3"/>
+  <circle cx="670" cy="400" r="5" fill="#1d4ed8"/><circle cx="910" cy="230" r="5" fill="#1d4ed8"/>
+  <line x1="888" y1="110" x2="888" y2="470" stroke="#64748b" stroke-dasharray="3 4"/>
+  <line x1="1092" y1="110" x2="1092" y2="470" stroke="#64748b" stroke-dasharray="3 4"/>
+  <text x="870" y="128" text-anchor="end" font-size="12" fill="#475569">Cận dưới slab trục x</text>
+  <text x="1100" y="128" font-size="12" fill="#475569">Cận trên</text>
+  <circle cx="888" cy="246" r="6" fill="#ea580c"/>
+  <text x="700" y="262" font-size="12" fill="#c2410c">Vào slab: t₁</text>
+  <text x="640" y="455" font-size="13" fill="#334155">Tính tham số vào/ra riêng cho ba trục x, y, z, lấy t_min = max(vào),</text>
+  <text x="640" y="477" font-size="13" fill="#334155">t_max = min(ra), rồi giao với [0,1]; t_min ≤ t_max là có giao</text>
+</svg>

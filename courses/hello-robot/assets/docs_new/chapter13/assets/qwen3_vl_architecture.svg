@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker>
+    <marker id="deep" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#7c3aed"/></marker>
+    <style>.t{font-family:'Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif;fill:#0f172a}.b{font-weight:700}.h{font-size:26px}.m{font-size:18px}.s{font-size:14px}.xs{font-size:12px}.box{stroke-width:2}</style>
+  </defs>
+  <rect width="1100" height="650" fill="#f8fafc"/>
+  <text x="550" y="40" text-anchor="middle" class="t b h">Chuỗi suy luận đa phương thức chính của Qwen3-VL trong chương</text>
+  <text x="550" y="68" text-anchor="middle" class="t s">Trừu tượng để dạy học: nêu vai trò của mã hoá thị giác, DeepStack, biểu diễn vị trí và sinh có cấu trúc</text>
+
+  <rect x="45" y="115" width="190" height="105" rx="18" fill="#dbeafe" stroke="#3b82f6" class="box"/>
+  <text x="140" y="150" text-anchor="middle" class="t b m">Ảnh bảng quan sát</text>
+  <text x="140" y="180" text-anchor="middle" class="t s">Khung ứng viên, nhãn màu</text>
+  <text x="140" y="203" text-anchor="middle" class="t xs">Ảnh RGB tĩnh</text>
+
+  <rect x="45" y="270" width="190" height="105" rx="18" fill="#ede9fe" stroke="#8b5cf6" class="box"/>
+  <text x="140" y="305" text-anchor="middle" class="t b m">Ngữ cảnh văn bản</text>
+  <text x="140" y="335" text-anchor="middle" class="t s">Quy tắc, tác vụ</text>
+  <text x="140" y="358" text-anchor="middle" class="t xs">Tóm tắt và tập ứng viên</text>
+
+  <rect x="305" y="95" width="235" height="300" rx="20" fill="#ecfeff" stroke="#0891b2" class="box"/>
+  <text x="422" y="130" text-anchor="middle" class="t b m">Vision Transformer</text>
+  <rect x="340" y="158" width="165" height="48" rx="10" fill="#cffafe" stroke="#06b6d4"/><text x="422" y="188" text-anchor="middle" class="t s">Tầng nông: cạnh và vân</text>
+  <rect x="340" y="229" width="165" height="48" rx="10" fill="#a5f3fc" stroke="#06b6d4"/><text x="422" y="259" text-anchor="middle" class="t s" style="font-size: 12.55px;">Tầng giữa: cấu trúc cục bộ</text>
+  <rect x="340" y="300" width="165" height="48" rx="10" fill="#67e8f9" stroke="#0891b2"/><text x="422" y="330" text-anchor="middle" class="t s" style="font-size: 13.82px;">Tầng sâu: ngữ nghĩa vật</text>
+  <text x="422" y="376" text-anchor="middle" class="t xs" style="font-size: 9.8px;">Mỗi độ sâu giữ thông tin ảnh ở độ mịn khác nhau</text>
+
+  <rect x="620" y="125" width="185" height="110" rx="18" fill="#fef3c7" stroke="#f59e0b" class="box"/>
+  <text x="712" y="159" text-anchor="middle" class="t b m">Chiếu thị giác</text>
+  <text x="712" y="188" text-anchor="middle" class="t s">Thống nhất số chiều ẩn</text>
+  <text x="712" y="213" text-anchor="middle" class="t xs">Tạo token thị giác</text>
+
+  <rect x="620" y="280" width="185" height="110" rx="18" fill="#ffedd5" stroke="#f97316" class="box"/>
+  <text x="712" y="314" text-anchor="middle" class="t b m">Biểu diễn vị trí</text>
+  <text x="712" y="343" text-anchor="middle" class="t s">Interleaved-MRoPE</text>
+  <text x="712" y="368" text-anchor="middle" class="t xs">Quan hệ cao, rộng, thời gian</text>
+
+  <rect x="870" y="145" width="190" height="260" rx="20" fill="#dcfce7" stroke="#22c55e" class="box"/>
+  <text x="965" y="180" text-anchor="middle" class="t b m">Mô hình Qwen</text>
+  <text x="965" y="215" text-anchor="middle" class="t s">Chú ý chung token ảnh</text>
+  <text x="965" y="242" text-anchor="middle" class="t s">và token văn bản</text>
+  <line x1="900" y1="265" x2="1030" y2="265" stroke="#86efac" stroke-width="2"/>
+  <text x="965" y="297" text-anchor="middle" class="t s">So khớp ngữ nghĩa</text>
+  <text x="965" y="326" text-anchor="middle" class="t s">So sánh ứng viên</text>
+  <text x="965" y="355" text-anchor="middle" class="t s">Tuân lệnh</text>
+  <text x="965" y="386" text-anchor="middle" class="t xs">Sinh tự hồi quy</text>
+
+  <g stroke="#475569" stroke-width="4" marker-end="url(#arrow)">
+    <line x1="235" y1="168" x2="295" y2="168"/>
+    <line x1="540" y1="180" x2="610" y2="180"/>
+    <line x1="805" y1="180" x2="860" y2="215"/>
+    <path d="M235 322 H590 Q610 322 610 335" fill="none"/>
+    <line x1="805" y1="335" x2="860" y2="335"/>
+  </g>
+  <g stroke="#7c3aed" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#deep)">
+    <path d="M505 182 H565 V455 H860 V365" fill="none"/>
+    <path d="M505 253 H575 V445 H850 V350" fill="none"/>
+  </g>
+  <text x="620" y="461" class="t b s" fill="#7c3aed">DeepStack: đặc trưng nhiều tầng</text>
+
+  <line x1="965" y1="405" x2="965" y2="465" stroke="#475569" stroke-width="4" marker-end="url(#arrow)"/>
+  <rect x="750" y="480" width="310" height="95" rx="18" fill="#ffffff" stroke="#64748b" class="box"/>
+  <text x="905" y="514" text-anchor="middle" class="t b m">Đầu ra có cấu trúc</text>
+  <text x="905" y="546" text-anchor="middle" class="t s">{"target":"blue","reason":"..."}</text>
+
+  <rect x="70" y="505" width="570" height="70" rx="16" fill="#fee2e2" stroke="#ef4444" class="box"/>
+  <text x="355" y="534" text-anchor="middle" class="t b s">Ranh giới năng lực</text>
+  <text x="355" y="558" text-anchor="middle" class="t s" style="font-size: 13.83px;">Mô hình lo chọn ngữ nghĩa; RGB-D lo toạ độ ba chiều, Nav2 lo đường đi và tránh vật cản</text>
+  <text x="550" y="620" text-anchor="middle" class="t xs">Căn chỉnh dấu thời gian video là năng lực mở rộng của Qwen3-VL, tác vụ ảnh tĩnh của chương không dùng.</text>
+</svg>

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="660" viewBox="0 0 1300 660" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5B6B7C"/>
+    </marker>
+    <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#C0392B"/>
+    </marker>
+  </defs>
+  <rect width="1300" height="660" fill="#FFFFFF"/>
+  <text x="650" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#1F2D3D">Bản đồ kiến thức Chương 9: phần nguyên lý ứng với module code</text>
+
+  
+  <path d="M 915 92 C 915 60, 405 60, 405 92" fill="none" stroke="#C0392B" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#o)"/>
+  <text x="660" y="70" text-anchor="middle" font-size="14" fill="#C0392B">Gắp đặt một món xong về vị trí, quan sát lại (vòng kín từng lượt)</text>
+
+  
+  <g font-size="15">
+    <rect x="40" y="95" width="220" height="110" rx="12" fill="#EAF2FB" stroke="#2E6DB4" stroke-width="2"/>
+    <text x="150" y="125" text-anchor="middle" font-weight="700" fill="#2E6DB4">Phần 1</text>
+    <text x="150" y="150" text-anchor="middle" fill="#1F2D3D">Chuỗi tác vụ đầy đủ</text>
+    <text x="150" y="175" text-anchor="middle" fill="#5B6B7C" font-size="13">Vào/ra từng khâu / kiến trúc</text>
+    <text x="150" y="195" text-anchor="middle" fill="#5B6B7C" font-size="13">Ranh giới scene và vật</text>
+
+    <rect x="295" y="95" width="220" height="110" rx="12" fill="#EAF2FB" stroke="#2E6DB4" stroke-width="2"/>
+    <text x="405" y="125" text-anchor="middle" font-weight="700" fill="#2E6DB4">Phần 2</text>
+    <text x="405" y="150" text-anchor="middle" fill="#1F2D3D">Nhận dạng 2D → đo 3D</text>
+    <text x="405" y="175" text-anchor="middle" fill="#5B6B7C" font-size="13">YOLO / SAM2 / chiếu ngược</text>
+    <text x="405" y="195" text-anchor="middle" fill="#5B6B7C" font-size="13">Đổi toạ độ / RANSAC bàn</text>
+
+    <rect x="550" y="95" width="220" height="110" rx="12" fill="#EAF2FB" stroke="#2E6DB4" stroke-width="2"/>
+    <text x="660" y="125" text-anchor="middle" font-weight="700" fill="#2E6DB4">Phần 3</text>
+    <text x="660" y="150" text-anchor="middle" fill="#1F2D3D">Hình học vật → đích gripper</text>
+    <text x="660" y="175" text-anchor="middle" fill="#5B6B7C" font-size="13">Tư thế 2.5D / backend hình học</text>
+    <text x="660" y="195" text-anchor="middle" fill="#5B6B7C" font-size="13">GraspGenX / lọc thống nhất</text>
+
+    <rect x="805" y="95" width="220" height="110" rx="12" fill="#EAF2FB" stroke="#2E6DB4" stroke-width="2"/>
+    <text x="915" y="125" text-anchor="middle" font-weight="700" fill="#2E6DB4">Phần 4</text>
+    <text x="915" y="150" text-anchor="middle" fill="#1F2D3D">Pose đích → chuyển động</text>
+    <text x="915" y="175" text-anchor="middle" fill="#5B6B7C" font-size="13">IK pose đủ / đường phân đoạn</text>
+    <text x="915" y="195" text-anchor="middle" fill="#5B6B7C" font-size="13">Va chạm gần đúng / nghiệm thu</text>
+
+    <rect x="1060" y="95" width="220" height="110" rx="12" fill="#EAF2FB" stroke="#2E6DB4" stroke-width="2"/>
+    <text x="1170" y="125" text-anchor="middle" font-weight="700" fill="#2E6DB4">Phần 5</text>
+    <text x="1170" y="150" text-anchor="middle" fill="#1F2D3D">Dữ liệu, huấn luyện, đánh giá</text>
+    <text x="1170" y="175" text-anchor="middle" fill="#5B6B7C" font-size="13">Nhãn phát hiện / ý nghĩa chỉ số</text>
+    <text x="1170" y="195" text-anchor="middle" fill="#5B6B7C" font-size="13">Cửa sổ quan sát bốn ô</text>
+  </g>
+  <line x1="260" y1="150" x2="293" y2="150" stroke="#5B6B7C" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="515" y1="150" x2="548" y2="150" stroke="#5B6B7C" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="770" y1="150" x2="803" y2="150" stroke="#5B6B7C" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="1025" y1="150" x2="1058" y2="150" stroke="#5B6B7C" stroke-width="2" marker-end="url(#a)"/>
+
+  
+  <g stroke="#9AA8B6" stroke-width="1.5" stroke-dasharray="5 4">
+    <line x1="150" y1="205" x2="150" y2="253" marker-end="url(#a)"/>
+    <line x1="405" y1="205" x2="405" y2="253" marker-end="url(#a)"/>
+    <line x1="660" y1="205" x2="660" y2="253" marker-end="url(#a)"/>
+    <line x1="915" y1="205" x2="915" y2="253" marker-end="url(#a)"/>
+    <line x1="1170" y1="205" x2="1170" y2="253" marker-end="url(#a)"/>
+  </g>
+  <text x="40" y="236" font-size="13" fill="#5B6B7C">Code tương ứng (code/code_chapter9/)</text>
+
+  <g font-size="14" fill="#1F2D3D">
+    <rect x="40" y="255" width="220" height="175" rx="10" fill="#F6F8FA" stroke="#9AA8B6"/>
+    <text x="58" y="285">demo_grasp.py</text>
+    <text x="58" y="312">config.py</text>
+    <text x="58" y="339">scene.py</text>
+    <text x="58" y="366">simulation.py</text>
+    <text x="58" y="393">worker_client.py</text>
+
+    <rect x="295" y="255" width="220" height="175" rx="10" fill="#F6F8FA" stroke="#9AA8B6"/>
+    <text x="313" y="285">camera.py</text>
+    <text x="313" y="312">perception.py</text>
+    <text x="313" y="339">pointcloud.py</text>
+    <text x="313" y="366">  unproject / fit_table</text>
+    <text x="313" y="393">worker.py（VisionPipeline）</text>
+
+    <rect x="550" y="255" width="220" height="175" rx="10" fill="#F6F8FA" stroke="#9AA8B6"/>
+    <text x="568" y="285">pointcloud.estimate_pose</text>
+    <text x="568" y="312">grasp_planner.py</text>
+    <text x="568" y="339">  geometric_grasps</text>
+    <text x="568" y="366">  filter_grasps</text>
+    <text x="568" y="393">graspgenx_backend.py</text>
+
+    <rect x="805" y="255" width="220" height="175" rx="10" fill="#F6F8FA" stroke="#9AA8B6"/>
+    <text x="823" y="285">kinematics.py（FK/IK）</text>
+    <text x="823" y="312">controller.py</text>
+    <text x="823" y="339">  plan / move / execute</text>
+    <text x="823" y="366">arm_controller.py</text>
+    <text x="823" y="393">scene.evaluate_lift / placed</text>
+
+    <rect x="1060" y="255" width="220" height="175" rx="10" fill="#F6F8FA" stroke="#9AA8B6"/>
+    <text x="1078" y="285">collect_dataset.py</text>
+    <text x="1078" y="312">train_detector.py</text>
+    <text x="1078" y="339">download_weights.py</text>
+    <text x="1078" y="366">viewer.py</text>
+    <text x="1078" y="393">replay.py / replay_plan.py</text>
+  </g>
+
+  
+  <rect x="40" y="470" width="1240" height="70" rx="12" fill="#FDF3E7" stroke="#D68910" stroke-width="2"/>
+  <text x="660" y="500" text-anchor="middle" font-size="16" font-weight="700" fill="#B9770E">Phần 6: cấu trúc code và phân tích cài đặt</text>
+  <text x="660" y="525" text-anchor="middle" font-size="14" fill="#1F2D3D">Tổ chức file → quan hệ gọi tiến trình và module → đọc từng đoạn một lượt gắp đặt theo vòng lặp chính demo_grasp.py</text>
+
+  <rect x="40" y="565" width="1240" height="70" rx="12" fill="#EAF7EF" stroke="#239B56" stroke-width="2"/>
+  <text x="660" y="595" text-anchor="middle" font-size="16" font-weight="700" fill="#1E8449">Phần 7: chạy code</text>
+  <text x="660" y="620" text-anchor="middle" font-size="14" fill="#1F2D3D">Mã nguồn, môi trường → trọng số → thu dữ liệu → huấn luyện YOLO → nhận thức → gắp đặt một/nhiều vật → báo cáo, kiểm tra offline</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="540" viewBox="0 0 1100 540">
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker>
+    <style>text{font-family:PingFang SC, Microsoft YaHei, sans-serif;fill:#0f172a}.b{font-weight:700}.h{font-size:22px}.m{font-size:16px}.s{font-size:13px}</style>
+  </defs>
+  <rect width="1100" height="540" fill="#ffffff"/>
+  <text x="550" y="36" text-anchor="middle" class="b h">Cấu trúc Prompt "lái được" của π0.7 (theo blog chính thức / arXiv 2604.15483; code chương không có)</text>
+
+  <rect x="40" y="70" width="300" height="400" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <text x="190" y="100" text-anchor="middle" class="b m">Ngữ cảnh trong Prompt</text>
+  <rect x="60" y="115" width="260" height="56" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="190" y="138" text-anchor="middle" class="b s">Ảnh camera hiện tại (kèm lịch sử)</text><text x="190" y="158" text-anchor="middle" class="s">Nhìn trước, hai cổ tay, tuỳ chọn nhìn sau</text>
+  <rect x="60" y="181" width="260" height="56" rx="8" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="190" y="204" text-anchor="middle" class="b s">Ngôn ngữ tác vụ + bước con</text><text x="190" y="224" text-anchor="middle" class="s">Mô tả từng bước chi tiết hơn</text>
+  <rect x="60" y="247" width="260" height="56" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <text x="190" y="270" text-anchor="middle" class="b s">Ảnh mục tiêu con</text><text x="190" y="290" text-anchor="middle" class="s">World model có thể sinh khi kiểm thử</text>
+  <rect x="60" y="313" width="260" height="56" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="190" y="336" text-anchor="middle" class="b s">Metadata của episode</text><text x="190" y="356" text-anchor="middle" class="s">Tốc độ, chất lượng: "làm thế nào"</text>
+  <rect x="60" y="379" width="260" height="56" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="190" y="402" text-anchor="middle" class="b s">Nhãn kiểu điều khiển</text><text x="190" y="422" text-anchor="middle" class="s">Điều khiển khớp / end effector</text>
+
+  <rect x="400" y="150" width="300" height="240" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="550" y="190" text-anchor="middle" class="b m">π0.7 VLA</text>
+  <text x="550" y="222" text-anchor="middle" class="s">Backbone VLM + action expert</text>
+  <text x="550" y="250" text-anchor="middle" class="s">Khi huấn luyện, dropout ngẫu nhiên</text>
+  <text x="550" y="274" text-anchor="middle" class="s">lệnh, ảnh, metadata</text>
+  <text x="550" y="306" text-anchor="middle" class="s">Khi suy luận, trên metadata dùng được</text>
+  <text x="550" y="330" text-anchor="middle" class="s">classifier-free guidance (CFG)</text>
+
+  <rect x="760" y="150" width="300" height="100" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="910" y="190" text-anchor="middle" class="b m">Action chunk liên tục</text>
+  <text x="910" y="218" text-anchor="middle" class="s">Prompt lái được "cách làm"</text>
+
+  <rect x="760" y="290" width="300" height="100" rx="14" fill="#fff7ed" stroke="#f97316" stroke-width="2"/>
+  <text x="910" y="322" text-anchor="middle" class="b m">Policy tầng cao / người hướng dẫn</text>
+  <text x="910" y="348" text-anchor="middle" class="s">Cập nhật bất đồng bộ lệnh con, ảnh mục tiêu</text>
+  <text x="910" y="372" text-anchor="middle" class="s">Mô hình động tác luôn dùng ngữ cảnh mới nhất</text>
+
+  <g stroke="#475569" stroke-width="2" marker-end="url(#arr)" fill="none">
+    <line x1="342" y1="270" x2="396" y2="270"/><line x1="702" y1="200" x2="756" y2="200"/>
+    <path d="M760,340 C600,480 300,500 200,440"/>
+  </g>
+  <text x="550" y="505" text-anchor="middle" class="s">Động cơ: đưa mọi dữ liệu đủ chiến lược, đủ mức thành thạo vào huấn luyện, rồi dùng ngữ cảnh chọn hành vi cần tái hiện</text>
+</svg>

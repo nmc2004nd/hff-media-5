@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="630" viewBox="0 0 1100 630">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker>
+    <style>.t{font-family:'Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif;fill:#0f172a}.b{font-weight:700}.h{font-size:25px}.m{font-size:18px}.s{font-size:14px}.xs{font-size:12px}</style>
+  </defs>
+  <rect width="1100" height="630" fill="#f8fafc"/>
+  <text x="550" y="40" text-anchor="middle" class="t b h">Dòng π: biểu đạt động tác, tổng quát hoá và ngữ cảnh liên tục tiến hoá</text>
+  <text x="550" y="68" text-anchor="middle" class="t s">Không đơn giản là "số phiên bản lớn hơn thì mạnh hơn", mà là các hướng thử về sinh động tác, thế giới mở và thực thi lái được</text>
+
+  <line x1="105" y1="215" x2="995" y2="215" stroke="#64748b" stroke-width="5" marker-end="url(#arrow)"/>
+  <g>
+    <circle cx="150" cy="215" r="13" fill="#8b5cf6"/><circle cx="365" cy="215" r="13" fill="#f97316"/><circle cx="580" cy="215" r="13" fill="#2563eb"/><circle cx="795" cy="215" r="13" fill="#0f766e"/><circle cx="975" cy="215" r="13" fill="#16a34a"/>
+  </g>
+
+  <g>
+    <rect x="55" y="100" width="190" height="95" rx="15" fill="#ede9fe" stroke="#8b5cf6" stroke-width="2"/>
+    <text x="150" y="131" text-anchor="middle" class="t b m">π0</text><text x="150" y="156" text-anchor="middle" class="t s" style="font-size: 12.64px;">Backbone VLM + action expert</text><text x="150" y="178" text-anchor="middle" class="t xs" style="font-size: 10.98px;">Chunk liên tục bằng flow matching</text>
+
+    <rect x="270" y="240" width="190" height="105" rx="15" fill="#ffedd5" stroke="#f97316" stroke-width="2"/>
+    <text x="365" y="272" text-anchor="middle" class="t b m">π0-FAST</text><text x="365" y="297" text-anchor="middle" class="t s">Tokenizer động tác FAST</text><text x="365" y="319" text-anchor="middle" class="t xs">Liên tục → token rời rạc</text><text x="365" y="337" text-anchor="middle" class="t xs">Sinh tự hồi quy</text>
+
+    <rect x="485" y="100" width="190" height="95" rx="15" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="580" y="131" text-anchor="middle" class="t b m">π0.5</text><text x="580" y="156" text-anchor="middle" class="t s">Tổng quát hoá thế giới mở</text><text x="580" y="178" text-anchor="middle" class="t xs">Phối hợp tầng cao, tầng thấp</text>
+
+    <rect x="700" y="240" width="190" height="105" rx="15" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+    <text x="795" y="272" text-anchor="middle" class="t b m">π0.6</text><text x="795" y="297" text-anchor="middle" class="t s">Backbone mạnh hơn</text><text x="795" y="319" text-anchor="middle" class="t xs">Mục tiêu liên tục + rời rạc</text><text x="795" y="337" text-anchor="middle" class="t xs">Thêm metadata cách thực thi</text>
+
+    <rect x="900" y="100" width="155" height="95" rx="15" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+    <text x="977" y="131" text-anchor="middle" class="t b m">π0.7</text><text x="977" y="156" text-anchor="middle" class="t s">Thực thi lái được</text><text x="977" y="178" text-anchor="middle" class="t xs" style="font-size: 10.56px;"><tspan x="977" dy="0.00em" style="font-size: 10.56px;">Lịch sử, mục tiêu</tspan><tspan x="977" dy="1.0em" style="font-size: 10.56px;">con, chất lượng</tspan></text>
+  </g>
+
+  <rect x="70" y="395" width="960" height="82" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="550" y="425" text-anchor="middle" class="t b m">Trục chính chung</text>
+  <text x="550" y="451" text-anchor="middle" class="t s">Hiểu ảnh và ngôn ngữ → hoà trạng thái robot → sinh động tác → tổng quát hoá qua nhiều robot, tác vụ, cách làm</text>
+
+  <rect x="70" y="505" width="595" height="78" rx="15" fill="#ecfdf5" stroke="#22c55e" stroke-width="2"/>
+  <text x="367" y="534" text-anchor="middle" class="t b s">Các mô hình code của chương nối thẳng được</text>
+  <text x="367" y="558" text-anchor="middle" class="t s">π0 | π0-FAST | π0.5 (trục chính ví dụ)</text>
+
+  <rect x="695" y="505" width="335" height="78" rx="15" fill="#fee2e2" stroke="#ef4444" stroke-width="2"/>
+  <text x="862" y="534" text-anchor="middle" class="t b s">Ranh giới cài đặt</text>
+  <text x="862" y="558" text-anchor="middle" class="t s">π0.6 / π0.7 chỉ giới thiệu nguyên lý</text>
+  <text x="862" y="576" text-anchor="middle" class="t xs" style="font-size: 11.84px;">Không chạy được bằng cách chỉ đổi đường dẫn checkpoint</text>
+</svg>
